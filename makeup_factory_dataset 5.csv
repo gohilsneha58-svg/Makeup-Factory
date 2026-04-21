@@ -1,0 +1,1001 @@
+OrderID,OrderDate,CustomerName,Product,Brand,Shade,Quantity,TotalPrice,FactoryLocation,StoreType,PaymentMethod,CustomerRating
+3082,21-08-2023,Customer_204,Nail Polish,L'Oréal,Nude,3,24,Chennai,Online,Card,1
+3887,03-11-2025,Customer_367,Nail Polish,Nykaa,Brown,2,16,Delhi,Distributor,Card,2
+3733,02-06-2025,Customer_193,Nail Polish,Fenty Beauty,Peach,3,24,Delhi,Online,UPI,5
+3938,24-12-2025,Customer_206,Nail Polish,Huda Beauty,Brown,1,8,Chennai,Distributor,UPI,3
+3655,16-03-2025,Customer_93,Blush,Maybelline,Light,3,54,Chennai,Distributor,Wallet,4
+3933,19-12-2025,Customer_371,Concealer,Maybelline,Coral,5,80,Mumbai,Distributor,Wallet,3
+3492,04-10-2024,Customer_238,Concealer,Fenty Beauty,Light,2,32,Hyderabad,Distributor,Cash,1
+3244,30-01-2024,Customer_11,Highlighter,Fenty Beauty,Transparent,1,25,Hyderabad,Distributor,Cash,4
+3554,05-12-2024,Customer_281,Foundation,Lakmé,Transparent,3,60,Mumbai,Distributor,Wallet,4
+3045,15-07-2023,Customer_326,Eyeliner,Huda Beauty,Dark,5,50,Chennai,Distributor,Wallet,4
+3959,14-01-2026,Customer_148,Foundation,Nykaa,Dark,1,20,Chennai,Distributor,Wallet,1
+3176,23-11-2023,Customer_10,Nail Polish,L'Oréal,Light,1,8,Mumbai,Distributor,Wallet,2
+3882,29-10-2025,Customer_168,Nail Polish,Lakmé,Medium,2,16,Hyderabad,Retail,Wallet,1
+3382,16-06-2024,Customer_335,Blush,Maybelline,Medium,1,18,Delhi,Online,Card,1
+3833,10-09-2025,Customer_124,Nail Polish,Fenty Beauty,Medium,1,8,Bangalore,Online,UPI,5
+3249,04-02-2024,Customer_260,Nail Polish,Revlon,Light,5,40,Hyderabad,Retail,Wallet,5
+3677,07-04-2025,Customer_135,Mascara,L'Oréal,Peach,4,60,Mumbai,Distributor,Cash,5
+3576,27-12-2024,Customer_177,Mascara,L'Oréal,Coral,5,75,Hyderabad,Distributor,Card,1
+3701,01-05-2025,Customer_317,Blush,Fenty Beauty,Light,3,54,Delhi,Distributor,,3
+3639,28-02-2025,Customer_189,Compact Powder,Huda Beauty,Medium,2,44,Hyderabad,Retail,Wallet,4
+3918,04-12-2025,Customer_103,Eyeliner,Nykaa,Nude,5,50,Delhi,Distributor,Wallet,1
+3960,15-01-2026,,Nail Polish,Lakmé,Medium,2,16,Mumbai,Online,Card,4
+3230,16-01-2024,Customer_341,Nail Polish,L'Oréal,Brown,4,32,Delhi,Retail,Wallet,2
+3559,10-12-2024,Customer_313,Concealer,Nykaa,Peach,3,48,Bangalore,Retail,Cash,4
+3009,09-06-2023,Customer_279,Compact Powder,Lakmé,,3,66,Bangalore,Online,Card,1
+3312,07-04-2024,Customer_29,Compact Powder,Huda Beauty,Nude,5,110,Bangalore,Retail,UPI,4
+3691,21-04-2025,,Eyeliner,MAC,Transparent,1,10,Bangalore,Online,Wallet,5
+3754,23-06-2025,Customer_286,Eyeliner,Lakmé,Medium,1,10,Bangalore,Distributor,UPI,1
+3798,06-08-2025,Customer_153,Compact Powder,MAC,,1,22,Hyderabad,Distributor,Wallet,3
+3023,23-06-2023,Customer_146,Foundation,Maybelline,Peach,1,20,Chennai,Online,UPI,4
+3865,12-10-2025,Customer_383,Nail Polish,MAC,Transparent,3,24,Hyderabad,Retail,Card,1
+3740,09-06-2025,Customer_1,Primer,Revlon,Light,5,95,Chennai,Retail,Cash,4
+3577,28-12-2024,Customer_106,Lipstick,Revlon,Transparent,3,36,Mumbai,Online,Wallet,2
+3159,06-11-2023,Customer_356,Eyeliner,Maybelline,Peach,4,40,Chennai,Retail,Cash,3
+3485,27-09-2024,Customer_184,Eyeliner,Maybelline,Coral,5,50,Delhi,Retail,Wallet,3
+3869,16-10-2025,Customer_234,Blush,Revlon,Nude,3,54,Bangalore,Distributor,UPI,3
+3560,11-12-2024,Customer_320,Nail Polish,Lakmé,Nude,1,8,Bangalore,Retail,Wallet,3
+3518,30-10-2024,Customer_192,Foundation,Maybelline,Nude,5,100,Chennai,Distributor,Cash,1
+3807,15-08-2025,Customer_230,Eyeliner,Revlon,Light,3,30,Hyderabad,Retail,UPI,1
+3596,16-01-2025,Customer_129,Mascara,Lakmé,Dark,2,30,Mumbai,Online,Cash,4
+3184,01-12-2023,Customer_250,Lipstick,L'Oréal,Light,5,60,Chennai,Retail,Wallet,3
+3503,15-10-2024,Customer_353,Concealer,Huda Beauty,Nude,2,32,Hyderabad,Retail,Wallet,5
+3048,18-07-2023,,Lipstick,Lakmé,Pink,1,12,Hyderabad,Distributor,UPI,2
+3038,08-07-2023,Customer_128,Eyeliner,L'Oréal,Light,2,20,Bangalore,Retail,Wallet,2
+3878,25-10-2025,Customer_305,Foundation,Lakmé,Peach,3,60,Mumbai,Distributor,Wallet,4
+3330,25-04-2024,Customer_298,Nail Polish,Fenty Beauty,Coral,4,32,Hyderabad,Online,UPI,4
+3328,23-04-2024,Customer_270,Concealer,Lakmé,Dark,1,16,Bangalore,Online,Card,1
+3214,31-12-2023,Customer_175,Lipstick,Huda Beauty,Pink,5,60,Mumbai,Distributor,,3
+3239,25-01-2024,Customer_305,Compact Powder,L'Oréal,Transparent,5,110,Mumbai,Retail,Card,3
+3321,16-04-2024,Customer_195,Lipstick,Lakmé,Light,5,60,Bangalore,Retail,UPI,5
+3443,16-08-2024,,Foundation,MAC,Pink,4,80,Bangalore,Retail,Card,4
+3286,12-03-2024,Customer_139,Mascara,L'Oréal,Medium,2,30,Delhi,Distributor,UPI,5
+3167,14-11-2023,Customer_197,Lipstick,Lakmé,Medium,3,36,Hyderabad,Retail,Cash,3
+3425,29-07-2024,Customer_232,Blush,Lakmé,,2,36,Delhi,Retail,Wallet,3
+3656,17-03-2025,Customer_145,Lipstick,Huda Beauty,Medium,3,36,Chennai,Distributor,Wallet,4
+3345,10-05-2024,Customer_9,Mascara,Revlon,Brown,3,45,Delhi,Online,Card,1
+3730,30-05-2025,Customer_350,Eyeliner,Fenty Beauty,Coral,3,30,Mumbai,Distributor,UPI,4
+3295,21-03-2024,Customer_295,,Fenty Beauty,Light,4,32,Mumbai,Distributor,UPI,5
+3408,12-07-2024,Customer_329,Eyeliner,L'Oréal,Brown,5,50,Delhi,Distributor,Wallet,5
+3550,01-12-2024,Customer_122,Eyeliner,Maybelline,Peach,2,20,Mumbai,Distributor,Cash,1
+3006,06-06-2023,Customer_212,Lipstick,MAC,Nude,5,60,Delhi,Online,UPI,3
+3367,01-06-2024,Customer_237,Eyeliner,Fenty Beauty,Red,2,20,Delhi,Online,Cash,4
+3188,05-12-2023,Customer_213,Highlighter,Fenty Beauty,Medium,2,50,Bangalore,Retail,Wallet,3
+3044,14-07-2023,Customer_74,Primer,Lakmé,Light,2,38,Hyderabad,Retail,,1
+3631,20-02-2025,Customer_16,Lipstick,Revlon,Brown,4,48,Bangalore,Retail,Wallet,2
+3870,17-10-2025,Customer_138,Mascara,Huda Beauty,Transparent,4,60,Mumbai,Distributor,Wallet,5
+3904,20-11-2025,,Concealer,Nykaa,Medium,5,80,Mumbai,Online,Wallet,2
+3667,28-03-2025,Customer_31,Blush,Lakmé,Brown,4,72,Delhi,Online,Cash,4
+3549,30-11-2024,Customer_235,,Revlon,Pink,3,48,Hyderabad,Retail,Card,5
+3697,27-04-2025,Customer_235,Nail Polish,Maybelline,Dark,1,8,Mumbai,Distributor,Cash,1
+3342,07-05-2024,Customer_117,Mascara,Lakmé,Pink,3,45,Delhi,Distributor,Cash,2
+3777,16-07-2025,Customer_167,Highlighter,Lakmé,Nude,3,75,Delhi,Online,Card,2
+3031,01-07-2023,Customer_91,Blush,Nykaa,Pink,1,18,Hyderabad,Distributor,Wallet,2
+3362,27-05-2024,Customer_249,Primer,Fenty Beauty,Light,4,76,Bangalore,Retail,Cash,4
+3473,15-09-2024,Customer_367,Eyeliner,MAC,Nude,5,50,Bangalore,Retail,Card,4
+3189,06-12-2023,Customer_350,,Maybelline,Peach,1,15,Mumbai,Distributor,Card,1
+3052,22-07-2023,Customer_181,Nail Polish,Lakmé,Dark,2,16,Bangalore,Retail,UPI,5
+3565,16-12-2024,,Nail Polish,Maybelline,Brown,3,24,Chennai,Retail,Cash,4
+3401,05-07-2024,Customer_45,Nail Polish,Lakmé,Nude,1,8,Bangalore,Retail,Wallet,2
+3583,03-01-2025,Customer_343,Concealer,Nykaa,Light,4,64,Mumbai,Online,Wallet,3
+3377,11-06-2024,Customer_17,,Nykaa,,1,15,Chennai,Distributor,Card,2
+3418,22-07-2024,Customer_176,Nail Polish,Maybelline,Nude,1,8,Delhi,Distributor,Wallet,3
+3396,30-06-2024,Customer_166,Blush,Fenty Beauty,Pink,5,90,Mumbai,Distributor,Card,2
+3386,20-06-2024,Customer_96,Primer,MAC,Peach,2,38,Bangalore,Distributor,Card,2
+3504,16-10-2024,Customer_226,Primer,Lakmé,Pink,1,19,Mumbai,Online,Card,1
+3403,07-07-2024,Customer_112,Mascara,Fenty Beauty,Medium,5,75,Hyderabad,Distributor,UPI,3
+3325,20-04-2024,Customer_61,Primer,L'Oréal,Pink,4,76,Bangalore,Distributor,Card,2
+3385,19-06-2024,Customer_28,Highlighter,Fenty Beauty,Coral,2,50,Mumbai,Retail,UPI,3
+3127,05-10-2023,Customer_72,Primer,Lakmé,Coral,3,57,Chennai,Online,UPI,4
+3355,20-05-2024,Customer_68,Highlighter,Lakmé,Peach,4,100,Bangalore,Online,Card,2
+3615,04-02-2025,Customer_29,Primer,Revlon,Light,4,76,Mumbai,Distributor,UPI,1
+3205,22-12-2023,Customer_213,Nail Polish,L'Oréal,Peach,3,24,Bangalore,Distributor,Wallet,5
+3716,16-05-2025,,Primer,Huda Beauty,Red,4,76,Mumbai,Distributor,UPI,2
+3390,24-06-2024,Customer_375,Eyeliner,Fenty Beauty,Medium,2,20,Mumbai,Distributor,Wallet,3
+3622,11-02-2025,Customer_398,Mascara,Nykaa,Transparent,5,75,Mumbai,Online,Wallet,1
+3275,01-03-2024,Customer_360,Concealer,L'Oréal,Peach,1,16,Delhi,Online,,5
+3191,08-12-2023,Customer_137,Lipstick,L'Oréal,Transparent,3,36,Bangalore,Distributor,Card,5
+3223,09-01-2024,Customer_247,Eyeliner,Nykaa,Nude,1,10,Mumbai,Distributor,Card,4
+3532,13-11-2024,Customer_321,Blush,Revlon,Medium,2,36,Bangalore,Retail,UPI,5
+3983,07-02-2026,Customer_310,Nail Polish,Fenty Beauty,Light,3,24,Delhi,Online,UPI,4
+3505,17-10-2024,,Nail Polish,L'Oréal,Light,5,40,Hyderabad,Distributor,Card,1
+3548,29-11-2024,,Eyeliner,Nykaa,Red,1,10,Delhi,Online,Cash,1
+3344,09-05-2024,Customer_266,Concealer,L'Oréal,Brown,3,48,Delhi,Online,Wallet,4
+3852,29-09-2025,Customer_264,Highlighter,Nykaa,Peach,5,125,Bangalore,Distributor,Card,5
+3225,11-01-2024,Customer_340,Foundation,Huda Beauty,Coral,1,20,Delhi,Online,Cash,5
+3381,15-06-2024,Customer_252,Foundation,Maybelline,Red,4,80,Hyderabad,Online,Cash,2
+3122,30-09-2023,Customer_76,Eyeliner,Revlon,Pink,5,50,Delhi,Online,Wallet,1
+3935,21-12-2025,Customer_146,Nail Polish,MAC,Dark,1,8,Delhi,Online,Cash,4
+3398,02-07-2024,Customer_249,,Revlon,Peach,2,40,Delhi,Distributor,Wallet,5
+3303,29-03-2024,Customer_159,Mascara,Fenty Beauty,Transparent,2,30,Mumbai,Distributor,Cash,4
+3758,27-06-2025,Customer_1,Foundation,Nykaa,Nude,3,60,Delhi,Distributor,Card,4
+3718,18-05-2025,Customer_76,Blush,Nykaa,Transparent,4,72,Chennai,Distributor,Card,5
+3098,06-09-2023,Customer_218,Mascara,L'Oréal,Dark,3,45,Hyderabad,Distributor,Cash,3
+3210,27-12-2023,Customer_13,Mascara,L'Oréal,Nude,2,30,Bangalore,Retail,Cash,5
+3041,11-07-2023,Customer_221,Concealer,Revlon,Pink,2,32,Hyderabad,Distributor,Cash,4
+3837,14-09-2025,Customer_268,Concealer,Huda Beauty,Brown,3,48,Mumbai,Online,UPI,1
+3327,22-04-2024,,Nail Polish,Fenty Beauty,Brown,4,32,Hyderabad,Retail,Card,4
+3651,12-03-2025,Customer_102,Blush,Lakmé,Brown,1,18,Chennai,Online,Wallet,4
+3652,13-03-2025,Customer_55,Nail Polish,Maybelline,Nude,1,8,Chennai,Distributor,UPI,2
+3309,04-04-2024,Customer_239,Primer,Fenty Beauty,Brown,4,76,Chennai,Online,Wallet,3
+3410,14-07-2024,Customer_72,Compact Powder,Maybelline,Coral,1,22,Hyderabad,Distributor,UPI,1
+3986,10-02-2026,Customer_221,Foundation,Huda Beauty,Coral,3,60,Bangalore,Distributor,Card,4
+3714,14-05-2025,Customer_280,Concealer,L'Oréal,Red,2,32,Hyderabad,Online,Cash,4
+3107,15-09-2023,Customer_36,Compact Powder,L'Oréal,Dark,2,44,Chennai,Distributor,Wallet,1
+3737,06-06-2025,Customer_100,Concealer,Lakmé,Medium,4,64,Bangalore,Online,,1
+3874,21-10-2025,Customer_284,Nail Polish,MAC,Brown,1,8,Delhi,Retail,Cash,4
+3488,30-09-2024,Customer_295,Highlighter,Lakmé,Medium,4,100,Mumbai,Distributor,Cash,2
+3830,07-09-2025,Customer_189,Primer,Maybelline,Peach,5,95,Bangalore,Online,Card,2
+3724,24-05-2025,Customer_325,Eyeliner,L'Oréal,Light,2,20,Hyderabad,Retail,Cash,3
+3138,16-10-2023,Customer_246,Concealer,Fenty Beauty,Nude,5,80,Mumbai,Retail,Cash,3
+3389,23-06-2024,Customer_236,,L'Oréal,Nude,2,20,Bangalore,Online,Wallet,1
+3673,03-04-2025,Customer_69,Primer,Nykaa,Coral,1,19,Chennai,Online,Card,2
+3180,27-11-2023,Customer_286,Compact Powder,Lakmé,Coral,4,88,Mumbai,Retail,Cash,4
+3693,23-04-2025,Customer_11,Foundation,L'Oréal,Pink,2,40,Delhi,Distributor,Cash,4
+3853,30-09-2025,Customer_243,Nail Polish,Revlon,,2,16,Chennai,Distributor,UPI,3
+3185,02-12-2023,Customer_316,Concealer,Revlon,Coral,5,80,Chennai,Distributor,Card,4
+3484,26-09-2024,Customer_9,Primer,Nykaa,Peach,1,19,Hyderabad,Distributor,UPI,5
+3373,07-06-2024,Customer_248,Primer,Revlon,Peach,5,95,Mumbai,Online,UPI,1
+3696,26-04-2025,Customer_182,Highlighter,Maybelline,Peach,3,75,Hyderabad,Online,Cash,2
+3686,16-04-2025,Customer_75,Primer,Maybelline,Coral,4,76,Bangalore,Retail,Cash,3
+3703,03-05-2025,Customer_229,Blush,MAC,,1,18,Delhi,Retail,Wallet,5
+3157,04-11-2023,Customer_197,Highlighter,Nykaa,Dark,2,50,Mumbai,Online,Cash,1
+3517,29-10-2024,,Foundation,Maybelline,Transparent,3,60,Mumbai,Retail,Cash,5
+3224,10-01-2024,Customer_318,Highlighter,L'Oréal,Light,1,25,Mumbai,Distributor,UPI,1
+3441,14-08-2024,Customer_281,,Maybelline,,1,20,Delhi,Retail,Card,5
+3513,25-10-2024,,Lipstick,Lakmé,Red,5,60,Delhi,Retail,Cash,3
+3434,07-08-2024,Customer_324,Blush,Fenty Beauty,Brown,4,72,Mumbai,Retail,Card,5
+3692,22-04-2025,Customer_217,Lipstick,L'Oréal,Nude,4,48,Chennai,Online,Wallet,3
+3734,03-06-2025,Customer_259,Nail Polish,MAC,Medium,3,24,Chennai,Online,Card,2
+3862,09-10-2025,Customer_370,Concealer,L'Oréal,Nude,5,80,Delhi,Distributor,Wallet,2
+3012,12-06-2023,Customer_354,Primer,MAC,Coral,2,38,Bangalore,Retail,UPI,3
+3825,02-09-2025,Customer_236,Mascara,MAC,Medium,2,30,Mumbai,Distributor,Cash,4
+3152,30-10-2023,Customer_328,Blush,L'Oréal,Light,2,36,Delhi,Retail,UPI,4
+3620,09-02-2025,Customer_204,Highlighter,MAC,Light,3,75,Chennai,Distributor,Cash,1
+3752,21-06-2025,Customer_82,Primer,Revlon,Light,3,57,Hyderabad,Retail,Wallet,2
+3791,30-07-2025,Customer_32,Concealer,MAC,Light,2,32,Mumbai,Online,Card,3
+3707,07-05-2025,Customer_34,Lipstick,Lakmé,Peach,4,48,Mumbai,Retail,Card,4
+3635,24-02-2025,Customer_373,Nail Polish,Revlon,Medium,1,8,Chennai,Retail,Cash,3
+3572,23-12-2024,Customer_160,Blush,Revlon,Medium,3,54,Chennai,Online,Card,4
+3553,04-12-2024,Customer_20,Mascara,Lakmé,Light,4,60,Bangalore,Distributor,Wallet,3
+3829,06-09-2025,Customer_161,Blush,Nykaa,Red,4,72,Delhi,Online,Cash,3
+3311,06-04-2024,Customer_50,Compact Powder,Revlon,Peach,3,66,Delhi,Online,UPI,5
+3477,19-09-2024,Customer_277,Highlighter,MAC,Light,5,125,Chennai,Online,Wallet,1
+3899,15-11-2025,Customer_159,Foundation,Maybelline,Nude,5,100,Delhi,Retail,UPI,2
+3255,10-02-2024,Customer_272,Lipstick,L'Oréal,,5,60,Chennai,Distributor,Wallet,5
+3604,24-01-2025,Customer_190,Mascara,Revlon,Pink,4,60,Bangalore,Distributor,Cash,3
+3304,30-03-2024,Customer_207,Mascara,Huda Beauty,Coral,1,15,Mumbai,Online,UPI,2
+3522,03-11-2024,Customer_158,Lipstick,Lakmé,Light,4,48,Mumbai,Distributor,,4
+3129,07-10-2023,Customer_236,Highlighter,Lakmé,Dark,3,75,Mumbai,Distributor,Wallet,3
+3514,26-10-2024,Customer_24,Eyeliner,Revlon,Transparent,1,10,Delhi,Retail,UPI,5
+3140,18-10-2023,Customer_203,Nail Polish,Huda Beauty,Pink,2,16,Bangalore,Retail,Wallet,3
+3361,26-05-2024,Customer_383,Eyeliner,Lakmé,Pink,4,40,Mumbai,Distributor,,5
+3054,24-07-2023,Customer_231,Primer,Huda Beauty,Light,5,95,Hyderabad,Retail,Card,5
+3341,06-05-2024,Customer_89,Eyeliner,L'Oréal,,2,20,Hyderabad,Retail,Cash,2
+3227,13-01-2024,Customer_81,Blush,L'Oréal,Pink,1,18,Chennai,Retail,Wallet,4
+3449,22-08-2024,Customer_171,Concealer,Nykaa,Red,5,80,Delhi,Online,Card,2
+3027,27-06-2023,Customer_74,Primer,Huda Beauty,Transparent,5,95,Bangalore,Distributor,Wallet,5
+3200,17-12-2023,Customer_217,Eyeliner,Nykaa,Pink,3,30,Bangalore,Online,UPI,3
+3364,29-05-2024,Customer_107,,Fenty Beauty,Dark,1,22,Mumbai,Distributor,Wallet,1
+3634,23-02-2025,Customer_342,Primer,Nykaa,Transparent,3,57,Bangalore,Online,,5
+3991,15-02-2026,Customer_166,Primer,Revlon,Transparent,4,76,Delhi,Retail,Cash,2
+3170,17-11-2023,Customer_234,Lipstick,L'Oréal,Coral,4,48,Delhi,Retail,Card,5
+3347,12-05-2024,Customer_334,Highlighter,Huda Beauty,Transparent,3,75,Delhi,Distributor,UPI,4
+3413,17-07-2024,Customer_236,Mascara,L'Oréal,Brown,4,60,Delhi,Online,,3
+3808,16-08-2025,Customer_163,Concealer,MAC,Medium,5,80,Chennai,Distributor,,2
+3735,04-06-2025,Customer_54,Mascara,Nykaa,Peach,3,45,Hyderabad,Distributor,Card,4
+3650,11-03-2025,Customer_72,Primer,Lakmé,Medium,1,19,Delhi,Retail,Cash,3
+3097,05-09-2023,Customer_40,Nail Polish,Revlon,Red,2,16,Delhi,Online,Wallet,1
+3568,19-12-2024,Customer_353,Compact Powder,Maybelline,Transparent,1,22,Mumbai,Retail,Wallet,3
+3906,22-11-2025,Customer_302,Blush,Maybelline,Coral,2,36,Bangalore,Retail,UPI,1
+3177,24-11-2023,Customer_181,Nail Polish,Lakmé,Dark,4,32,Bangalore,Online,UPI,1
+3039,09-07-2023,Customer_102,Blush,Revlon,Peach,5,90,Bangalore,Distributor,Wallet,1
+3439,12-08-2024,Customer_323,Highlighter,Revlon,Transparent,2,50,Delhi,Retail,Card,3
+3493,05-10-2024,Customer_306,Concealer,Revlon,Red,5,80,Bangalore,Distributor,Card,4
+3025,25-06-2023,Customer_204,Nail Polish,Huda Beauty,Coral,1,8,Hyderabad,Retail,Wallet,3
+3657,18-03-2025,,Mascara,L'Oréal,Medium,1,15,Chennai,Distributor,UPI,1
+3729,29-05-2025,Customer_192,Blush,MAC,Pink,5,90,Delhi,Retail,Card,1
+3083,22-08-2023,Customer_60,Mascara,L'Oréal,Dark,4,60,Bangalore,Retail,Cash,3
+3372,06-06-2024,Customer_348,Blush,Revlon,Dark,3,54,Mumbai,Distributor,UPI,5
+3956,11-01-2026,Customer_82,Blush,Fenty Beauty,,5,90,Delhi,Distributor,Wallet,5
+3033,03-07-2023,Customer_235,,Fenty Beauty,Peach,3,57,Chennai,Retail,Card,2
+3751,20-06-2025,Customer_197,Compact Powder,Huda Beauty,Nude,2,44,Hyderabad,Online,Card,5
+3803,11-08-2025,Customer_288,Eyeliner,Maybelline,Peach,5,50,Chennai,Online,UPI,5
+3432,05-08-2024,Customer_330,,L'Oréal,Light,5,40,Chennai,Distributor,Cash,4
+3903,19-11-2025,Customer_354,Nail Polish,Maybelline,Transparent,2,16,Bangalore,Distributor,Cash,3
+3841,18-09-2025,,Lipstick,Maybelline,Coral,4,48,Hyderabad,Distributor,UPI,1
+3712,12-05-2025,Customer_38,Nail Polish,MAC,Peach,1,8,Chennai,Retail,UPI,3
+3419,23-07-2024,Customer_120,Nail Polish,L'Oréal,Peach,3,24,Bangalore,Retail,Card,4
+3628,17-02-2025,Customer_338,Primer,Huda Beauty,Dark,4,76,Chennai,Retail,Cash,3
+3480,22-09-2024,Customer_21,Primer,Nykaa,Brown,5,95,Bangalore,Retail,Wallet,3
+3900,16-11-2025,Customer_371,Eyeliner,Maybelline,Pink,2,20,Chennai,Online,Wallet,4
+3944,30-12-2025,Customer_364,Mascara,Lakmé,Brown,1,15,Delhi,Online,Wallet,5
+3939,25-12-2025,Customer_9,Primer,MAC,Transparent,1,19,Chennai,Online,Wallet,2
+3826,03-09-2025,Customer_307,Nail Polish,Huda Beauty,Nude,1,8,Chennai,Retail,Wallet,5
+3106,14-09-2023,Customer_351,Highlighter,MAC,Light,2,50,Chennai,Retail,Card,4
+3643,04-03-2025,Customer_394,Eyeliner,Maybelline,Red,3,30,Mumbai,Online,Cash,2
+3662,23-03-2025,Customer_329,Blush,L'Oréal,Nude,4,72,Bangalore,Retail,Card,5
+3142,20-10-2023,Customer_363,Foundation,Nykaa,Coral,2,40,Delhi,Distributor,UPI,1
+3713,13-05-2025,Customer_142,Eyeliner,Nykaa,Brown,2,20,Delhi,Retail,UPI,4
+3165,12-11-2023,Customer_145,Mascara,Maybelline,Peach,3,45,Hyderabad,Distributor,Cash,2
+3483,25-09-2024,Customer_221,Highlighter,MAC,Red,5,125,Bangalore,Online,UPI,5
+3949,04-01-2026,Customer_282,Compact Powder,Nykaa,Peach,1,22,Chennai,Retail,Wallet,1
+3289,15-03-2024,Customer_125,Compact Powder,L'Oréal,Red,5,110,Bangalore,Retail,UPI,1
+3945,31-12-2025,Customer_88,Foundation,MAC,Dark,4,80,Hyderabad,Distributor,Cash,5
+3175,22-11-2023,Customer_171,Compact Powder,L'Oréal,Light,5,110,Bangalore,Distributor,Card,3
+3320,15-04-2024,Customer_191,Compact Powder,MAC,,4,88,Mumbai,Online,Wallet,1
+3678,08-04-2025,Customer_151,Foundation,Nykaa,Red,1,20,Delhi,Retail,Cash,1
+3118,26-09-2023,Customer_80,Primer,Nykaa,Dark,4,76,Chennai,Online,Wallet,1
+3081,20-08-2023,Customer_295,Blush,Fenty Beauty,Transparent,2,36,Delhi,Online,Wallet,2
+3494,06-10-2024,Customer_286,Blush,Maybelline,Transparent,1,18,Delhi,Retail,Card,5
+3161,08-11-2023,Customer_311,Lipstick,Revlon,Coral,4,48,Mumbai,Distributor,Card,4
+3498,10-10-2024,Customer_37,Concealer,Nykaa,Transparent,4,64,Hyderabad,Online,Cash,5
+3198,15-12-2023,Customer_79,Concealer,Fenty Beauty,Coral,2,32,Mumbai,Retail,Card,2
+3343,08-05-2024,Customer_38,Eyeliner,Maybelline,Coral,3,30,Mumbai,Distributor,UPI,1
+3075,14-08-2023,Customer_343,Highlighter,Fenty Beauty,Dark,2,50,Delhi,Retail,Card,1
+3298,24-03-2024,Customer_90,Eyeliner,Fenty Beauty,Red,3,30,Delhi,Retail,Cash,5
+3462,04-09-2024,Customer_279,Highlighter,Nykaa,Red,4,100,Bangalore,Online,Card,1
+3827,04-09-2025,Customer_65,Eyeliner,MAC,Red,4,40,Mumbai,Retail,UPI,1
+3653,14-03-2025,Customer_252,Concealer,Huda Beauty,Coral,2,32,Mumbai,Retail,Wallet,2
+3481,23-09-2024,Customer_64,Mascara,Huda Beauty,Light,2,30,Bangalore,Online,Wallet,5
+3271,26-02-2024,,Blush,Lakmé,Pink,1,18,Chennai,Retail,UPI,5
+3537,18-11-2024,Customer_282,Eyeliner,Fenty Beauty,Dark,4,40,Chennai,Retail,,4
+3357,22-05-2024,Customer_303,Compact Powder,Fenty Beauty,Pink,3,66,Bangalore,Distributor,Card,2
+3905,21-11-2025,Customer_324,Foundation,Fenty Beauty,Medium,2,40,Delhi,Distributor,UPI,2
+3428,01-08-2024,Customer_395,Concealer,Revlon,,3,48,Bangalore,Retail,Wallet,5
+3319,14-04-2024,Customer_386,Concealer,Revlon,Peach,3,48,Delhi,Distributor,Card,2
+3767,06-07-2025,Customer_362,Primer,Maybelline,,3,57,Delhi,Online,Card,3
+3820,28-08-2025,Customer_219,Concealer,Lakmé,Pink,4,64,Bangalore,Retail,Card,3
+3128,06-10-2023,Customer_30,Mascara,Huda Beauty,Transparent,5,75,Bangalore,Retail,UPI,3
+3976,31-01-2026,Customer_365,,Revlon,Nude,2,24,Chennai,Retail,Wallet,1
+3861,08-10-2025,Customer_305,Highlighter,L'Oréal,Transparent,4,100,Hyderabad,Distributor,UPI,4
+3378,12-06-2024,Customer_128,Lipstick,Nykaa,Transparent,5,60,Hyderabad,Distributor,UPI,2
+3395,29-06-2024,Customer_399,Highlighter,MAC,Brown,4,100,Hyderabad,Online,UPI,1
+3172,19-11-2023,Customer_174,Highlighter,Huda Beauty,Peach,3,75,Hyderabad,Retail,Card,4
+3774,13-07-2025,Customer_69,Primer,Nykaa,Coral,2,38,Bangalore,Online,Card,1
+3710,10-05-2025,Customer_63,Blush,Fenty Beauty,Pink,4,72,Delhi,Retail,Card,1
+3679,09-04-2025,Customer_77,Nail Polish,L'Oréal,Dark,3,24,Chennai,Online,Cash,4
+3715,15-05-2025,Customer_356,Eyeliner,Maybelline,Medium,3,30,Bangalore,Distributor,Card,5
+3392,26-06-2024,Customer_239,Foundation,MAC,Light,3,60,Delhi,Distributor,,5
+3621,10-02-2025,,Lipstick,MAC,Dark,4,48,Chennai,Online,Cash,2
+3117,25-09-2023,Customer_353,Lipstick,MAC,Peach,3,36,Chennai,Online,Wallet,5
+3784,23-07-2025,Customer_103,Blush,L'Oréal,Red,5,90,Hyderabad,Online,Card,2
+3290,16-03-2024,Customer_53,Lipstick,Maybelline,Light,1,12,Delhi,Online,Card,1
+3886,02-11-2025,Customer_13,Nail Polish,Lakmé,Nude,3,24,Delhi,Distributor,Wallet,4
+3067,06-08-2023,Customer_138,Highlighter,MAC,Brown,1,25,Mumbai,Retail,Wallet,3
+3971,26-01-2026,Customer_363,Highlighter,Nykaa,Pink,4,100,Hyderabad,Online,Cash,5
+3456,29-08-2024,Customer_285,Lipstick,Revlon,Peach,5,60,Mumbai,Distributor,Card,2
+3979,03-02-2026,Customer_78,Highlighter,Revlon,Brown,5,125,Mumbai,Distributor,UPI,1
+3636,25-02-2025,Customer_303,Highlighter,MAC,Transparent,1,25,Hyderabad,Retail,Cash,1
+3534,15-11-2024,Customer_52,Blush,Maybelline,,1,18,Chennai,Online,Cash,3
+3366,31-05-2024,Customer_48,Eyeliner,Fenty Beauty,Brown,2,20,Hyderabad,Retail,Cash,3
+3297,23-03-2024,Customer_256,Mascara,Huda Beauty,Coral,2,30,Delhi,Distributor,Card,2
+3030,30-06-2023,Customer_372,Blush,Nykaa,,3,54,Hyderabad,Distributor,,4
+3923,09-12-2025,Customer_295,Lipstick,Maybelline,Pink,2,24,Mumbai,Retail,Cash,5
+3742,11-06-2025,Customer_242,,Revlon,Peach,4,60,Mumbai,Retail,UPI,3
+3334,29-04-2024,Customer_30,Foundation,Huda Beauty,Dark,2,40,Bangalore,Distributor,Wallet,5
+3166,13-11-2023,Customer_53,Compact Powder,Nykaa,Brown,1,22,Mumbai,Distributor,Card,2
+3510,22-10-2024,Customer_346,Blush,Fenty Beauty,Dark,3,54,Mumbai,Online,Card,2
+3091,30-08-2023,Customer_86,Highlighter,Nykaa,Peach,3,75,Mumbai,Retail,Card,4
+3110,18-09-2023,Customer_14,Eyeliner,Lakmé,Brown,5,50,Chennai,Retail,Wallet,1
+3663,24-03-2025,Customer_232,Concealer,Revlon,Dark,4,64,Delhi,Distributor,,2
+3526,07-11-2024,Customer_119,Compact Powder,Fenty Beauty,Peach,5,110,Hyderabad,Online,Wallet,3
+3047,17-07-2023,Customer_53,Primer,Fenty Beauty,Transparent,2,38,Mumbai,Distributor,Cash,2
+3057,27-07-2023,Customer_80,Lipstick,Nykaa,Pink,3,36,Delhi,Online,Card,1
+3368,02-06-2024,Customer_90,Eyeliner,L'Oréal,Coral,4,40,Bangalore,Distributor,Card,5
+3571,22-12-2024,Customer_75,Nail Polish,MAC,Red,2,16,Bangalore,Distributor,Wallet,3
+3540,21-11-2024,Customer_261,Primer,MAC,Brown,5,95,Chennai,Retail,Wallet,4
+3216,02-01-2024,Customer_189,Mascara,Fenty Beauty,,1,15,Bangalore,Distributor,Card,3
+3578,29-12-2024,Customer_88,Mascara,Nykaa,Peach,5,75,Chennai,Online,UPI,5
+3638,27-02-2025,Customer_59,Concealer,Fenty Beauty,Light,1,16,Bangalore,Retail,Wallet,2
+3258,13-02-2024,Customer_277,Highlighter,Maybelline,Light,4,100,Chennai,Online,Wallet,2
+3051,21-07-2023,Customer_63,Mascara,MAC,Peach,3,45,Bangalore,Retail,UPI,3
+3458,31-08-2024,Customer_29,Foundation,Revlon,Red,4,80,Bangalore,Distributor,Card,1
+3555,06-12-2024,Customer_202,Foundation,Lakmé,Nude,3,60,Bangalore,Online,Wallet,1
+3287,13-03-2024,Customer_296,Highlighter,Huda Beauty,Pink,5,125,Delhi,Retail,UPI,4
+3516,28-10-2024,Customer_237,Primer,L'Oréal,Brown,5,95,Mumbai,Distributor,UPI,3
+3158,05-11-2023,Customer_142,Lipstick,L'Oréal,Pink,2,24,Mumbai,Online,Card,5
+3336,01-05-2024,Customer_214,Compact Powder,L'Oréal,Peach,1,22,Bangalore,Retail,UPI,1
+3817,25-08-2025,Customer_293,Foundation,Lakmé,Transparent,5,100,Hyderabad,Online,Wallet,3
+3414,18-07-2024,Customer_255,Concealer,MAC,Transparent,5,80,Mumbai,Retail,Cash,3
+3908,24-11-2025,Customer_62,,L'Oréal,Pink,5,75,Chennai,Distributor,Cash,2
+3069,08-08-2023,Customer_62,Nail Polish,Nykaa,Medium,5,40,Hyderabad,Retail,Card,1
+3616,05-02-2025,Customer_288,Concealer,Huda Beauty,Dark,2,32,Bangalore,Retail,UPI,5
+3999,23-02-2026,Customer_164,,L'Oréal,Dark,1,25,Chennai,Retail,Wallet,2
+3194,11-12-2023,Customer_239,Foundation,Lakmé,Transparent,2,40,Mumbai,Online,Cash,3
+3496,08-10-2024,Customer_172,Eyeliner,Fenty Beauty,Peach,4,40,Hyderabad,Distributor,,2
+3108,16-09-2023,Customer_132,Lipstick,Nykaa,Coral,3,36,Delhi,Retail,UPI,1
+3981,05-02-2026,,Compact Powder,MAC,Coral,2,44,Delhi,Online,Wallet,5
+3502,14-10-2024,Customer_93,Lipstick,Huda Beauty,Peach,5,60,Mumbai,Distributor,Card,3
+3728,28-05-2025,Customer_319,Primer,Huda Beauty,Pink,1,19,Mumbai,Retail,Wallet,2
+3313,08-04-2024,Customer_42,,Lakmé,Brown,4,100,Hyderabad,Retail,Wallet,2
+3008,08-06-2023,Customer_161,Eyeliner,Revlon,Pink,1,10,Hyderabad,Distributor,Cash,3
+3022,22-06-2023,Customer_229,Foundation,Fenty Beauty,Pink,4,80,Delhi,Distributor,Cash,1
+3601,21-01-2025,Customer_146,Eyeliner,Revlon,Brown,1,10,Mumbai,Distributor,Wallet,2
+3562,13-12-2024,Customer_250,Eyeliner,Fenty Beauty,Nude,4,40,Hyderabad,Online,Cash,4
+3557,08-12-2024,Customer_346,Blush,Fenty Beauty,,3,54,Hyderabad,Online,UPI,2
+3099,07-09-2023,Customer_127,Lipstick,Huda Beauty,Nude,5,60,Delhi,Distributor,UPI,4
+3151,29-10-2023,Customer_153,Concealer,Nykaa,Medium,1,16,Bangalore,Online,Wallet,2
+3531,12-11-2024,Customer_251,Eyeliner,Huda Beauty,Coral,2,20,Delhi,Retail,Cash,5
+3946,01-01-2026,Customer_130,Mascara,L'Oréal,,1,15,Delhi,Retail,Cash,5
+3711,11-05-2025,Customer_249,Lipstick,L'Oréal,Pink,5,60,Chennai,Online,Card,5
+3055,25-07-2023,Customer_297,Foundation,Nykaa,Light,5,100,Mumbai,Retail,Wallet,3
+3397,01-07-2024,Customer_323,Blush,L'Oréal,,5,90,Mumbai,Retail,Wallet,2
+3575,26-12-2024,Customer_254,Foundation,MAC,Brown,3,60,Bangalore,Distributor,Card,3
+3794,02-08-2025,Customer_69,Foundation,L'Oréal,Medium,1,20,Delhi,Retail,Cash,2
+3788,27-07-2025,Customer_115,Mascara,Revlon,Medium,4,60,Hyderabad,Online,Wallet,3
+3756,25-06-2025,Customer_99,Blush,Nykaa,Red,4,72,Hyderabad,Retail,Cash,4
+3076,15-08-2023,Customer_279,Mascara,Huda Beauty,Coral,3,45,Hyderabad,Retail,UPI,3
+3235,21-01-2024,Customer_13,Lipstick,Maybelline,Coral,1,12,Chennai,Online,UPI,4
+3429,02-08-2024,Customer_81,Nail Polish,MAC,Transparent,4,32,Bangalore,Online,Card,1
+3363,28-05-2024,Customer_25,Primer,Huda Beauty,Transparent,5,95,Mumbai,Online,UPI,2
+3789,28-07-2025,Customer_156,Primer,MAC,Peach,3,57,Bangalore,Distributor,Wallet,4
+3251,06-02-2024,Customer_251,Blush,Maybelline,Red,2,36,Delhi,Online,UPI,1
+3050,20-07-2023,Customer_230,Compact Powder,Huda Beauty,Red,4,88,Bangalore,Distributor,,3
+3300,26-03-2024,Customer_124,Primer,Maybelline,Transparent,2,38,Mumbai,Retail,Card,5
+3346,11-05-2024,Customer_124,Nail Polish,Nykaa,Transparent,1,8,Mumbai,Distributor,Wallet,3
+3973,28-01-2026,Customer_185,Compact Powder,L'Oréal,Nude,4,88,Bangalore,Distributor,Card,4
+3930,16-12-2025,Customer_327,Highlighter,Maybelline,Nude,4,100,Chennai,Distributor,Wallet,4
+3605,25-01-2025,,Lipstick,L'Oréal,Transparent,3,36,Hyderabad,Distributor,Cash,1
+3049,19-07-2023,Customer_312,Concealer,Lakmé,Coral,4,64,Chennai,Online,Wallet,4
+3848,25-09-2025,Customer_66,Lipstick,Fenty Beauty,Nude,4,48,Hyderabad,Retail,Card,3
+3893,09-11-2025,Customer_356,Concealer,Fenty Beauty,Transparent,1,16,Hyderabad,Retail,Card,1
+3281,07-03-2024,Customer_139,Primer,Huda Beauty,Brown,1,19,Hyderabad,Retail,Cash,1
+3845,22-09-2025,Customer_168,Concealer,Revlon,Pink,3,48,Delhi,Distributor,UPI,4
+3725,25-05-2025,Customer_121,Mascara,Nykaa,Medium,3,45,Delhi,Retail,UPI,3
+3775,14-07-2025,Customer_225,Nail Polish,Revlon,Peach,4,32,Hyderabad,Retail,Wallet,3
+3593,13-01-2025,Customer_240,Lipstick,Revlon,Transparent,5,60,Bangalore,Retail,Wallet,3
+3521,02-11-2024,Customer_115,Primer,Lakmé,Medium,2,38,Chennai,Distributor,Cash,5
+3193,10-12-2023,Customer_163,Foundation,L'Oréal,Dark,1,20,Chennai,Retail,,4
+3478,20-09-2024,Customer_356,Blush,L'Oréal,Peach,1,18,Mumbai,Retail,Wallet,1
+3844,21-09-2025,Customer_3,Foundation,L'Oréal,Pink,5,100,Bangalore,Online,Card,5
+3306,01-04-2024,,Eyeliner,MAC,Pink,3,30,Hyderabad,Distributor,Wallet,4
+3003,03-06-2023,Customer_351,Primer,Huda Beauty,Nude,4,76,Delhi,Retail,Cash,3
+3666,27-03-2025,Customer_278,Eyeliner,Maybelline,Medium,4,40,Chennai,Online,UPI,3
+3919,05-12-2025,Customer_365,Compact Powder,MAC,Red,5,110,Mumbai,Online,Cash,2
+3173,20-11-2023,Customer_184,Primer,L'Oréal,Transparent,5,95,Hyderabad,Online,Wallet,4
+3727,27-05-2025,Customer_349,Compact Powder,Maybelline,Coral,3,66,Mumbai,Online,Card,5
+3665,26-03-2025,Customer_93,,Fenty Beauty,Nude,5,90,Delhi,Retail,Cash,3
+3792,31-07-2025,Customer_53,Primer,Lakmé,Brown,3,57,Chennai,Retail,Cash,3
+3093,01-09-2023,Customer_193,Foundation,Maybelline,Light,2,40,Mumbai,Distributor,UPI,3
+3613,02-02-2025,Customer_197,Primer,MAC,Coral,4,76,Bangalore,Online,Cash,5
+3814,22-08-2025,Customer_340,Compact Powder,Nykaa,Coral,3,66,Delhi,Retail,Cash,2
+3195,12-12-2023,Customer_347,Nail Polish,MAC,Peach,5,40,Hyderabad,Retail,,5
+3421,25-07-2024,Customer_283,Compact Powder,Revlon,Medium,4,88,Mumbai,Distributor,,2
+3912,28-11-2025,Customer_16,Lipstick,Maybelline,Pink,1,12,Bangalore,Retail,UPI,2
+3552,03-12-2024,Customer_51,Lipstick,Fenty Beauty,Dark,1,12,Chennai,Distributor,Cash,2
+3393,27-06-2024,Customer_368,Concealer,Huda Beauty,Red,1,16,Bangalore,Distributor,Cash,2
+3936,22-12-2025,Customer_307,Mascara,MAC,Peach,5,75,Bangalore,Distributor,UPI,3
+3380,14-06-2024,Customer_143,Mascara,L'Oréal,Dark,3,45,Bangalore,Retail,UPI,2
+3237,23-01-2024,Customer_245,,MAC,Dark,1,12,Hyderabad,Distributor,UPI,4
+3259,14-02-2024,Customer_151,Concealer,Revlon,Medium,5,80,Mumbai,Online,Cash,4
+3864,11-10-2025,Customer_341,Concealer,Revlon,Red,1,16,Bangalore,Retail,Card,3
+3744,13-06-2025,Customer_371,Highlighter,Maybelline,Transparent,5,125,Hyderabad,Retail,Card,1
+3435,08-08-2024,Customer_165,Eyeliner,Nykaa,Nude,4,40,Delhi,Distributor,UPI,5
+3687,17-04-2025,Customer_41,Highlighter,Lakmé,Coral,1,25,Delhi,Retail,Wallet,1
+3064,03-08-2023,Customer_22,Lipstick,L'Oréal,Light,2,24,Hyderabad,Retail,Wallet,2
+3847,24-09-2025,Customer_176,Primer,Revlon,Nude,4,76,Hyderabad,Retail,Wallet,4
+3877,24-10-2025,Customer_321,Mascara,Fenty Beauty,Nude,3,45,Hyderabad,Online,Card,2
+3917,03-12-2025,Customer_313,Highlighter,Lakmé,Red,1,25,Bangalore,Online,UPI,4
+3519,31-10-2024,Customer_78,Blush,Nykaa,Red,2,36,Chennai,Distributor,Cash,5
+3011,11-06-2023,Customer_207,Lipstick,MAC,,1,12,Bangalore,Retail,Card,2
+3654,15-03-2025,,Highlighter,Fenty Beauty,Nude,5,125,Chennai,Retail,Card,3
+3858,05-10-2025,Customer_306,Foundation,Maybelline,Transparent,3,60,Delhi,Retail,Cash,4
+3669,30-03-2025,Customer_3,Foundation,Revlon,Dark,5,100,Bangalore,Retail,Card,1
+3243,29-01-2024,Customer_45,Foundation,Huda Beauty,Red,2,40,Bangalore,Distributor,Card,1
+3090,29-08-2023,Customer_397,Blush,MAC,Coral,2,36,Mumbai,Online,Card,1
+3459,01-09-2024,Customer_316,Concealer,Lakmé,Dark,5,80,Bangalore,Distributor,UPI,1
+3896,12-11-2025,Customer_12,Primer,L'Oréal,Brown,1,19,Delhi,Online,Wallet,4
+3785,24-07-2025,Customer_145,Concealer,Huda Beauty,Nude,5,80,Chennai,Retail,UPI,5
+3139,17-10-2023,,Blush,Nykaa,Nude,1,18,Hyderabad,Online,Wallet,5
+3043,13-07-2023,Customer_352,Foundation,Maybelline,,2,40,Mumbai,Retail,Cash,2
+3624,13-02-2025,Customer_306,,Nykaa,Brown,1,20,Chennai,Online,Cash,1
+3995,19-02-2026,Customer_384,Concealer,Huda Beauty,Transparent,2,32,Bangalore,Retail,Card,5
+3073,12-08-2023,Customer_242,Primer,Nykaa,Red,4,76,Mumbai,Online,UPI,4
+3907,23-11-2025,Customer_248,Lipstick,Huda Beauty,Transparent,5,60,Delhi,Retail,Card,1
+3207,24-12-2023,Customer_344,Foundation,Huda Beauty,Dark,1,20,Mumbai,Retail,UPI,1
+3426,30-07-2024,Customer_143,Blush,Nykaa,Light,5,90,Chennai,Distributor,UPI,1
+3111,19-09-2023,Customer_89,Eyeliner,Nykaa,Red,4,40,Hyderabad,Distributor,UPI,1
+3252,07-02-2024,Customer_37,Blush,MAC,,5,90,Mumbai,Retail,Wallet,4
+3873,20-10-2025,Customer_185,Foundation,Huda Beauty,Nude,1,20,Delhi,Distributor,Card,5
+3079,18-08-2023,Customer_88,Concealer,MAC,Transparent,1,16,Chennai,Online,UPI,5
+3612,01-02-2025,Customer_393,Blush,Revlon,Transparent,3,54,Chennai,Retail,Card,5
+3085,24-08-2023,Customer_197,Mascara,Lakmé,Coral,5,75,Chennai,Distributor,Wallet,1
+3274,29-02-2024,Customer_358,Compact Powder,Revlon,Brown,4,88,Bangalore,Distributor,Wallet,3
+3070,09-08-2023,Customer_37,Blush,Huda Beauty,Dark,3,54,Hyderabad,Distributor,UPI,4
+3996,20-02-2026,Customer_86,Foundation,Revlon,Brown,4,80,Bangalore,Distributor,Cash,2
+3379,13-06-2024,Customer_313,Nail Polish,Lakmé,Brown,3,24,Delhi,Online,UPI,5
+3323,18-04-2024,Customer_177,Compact Powder,Maybelline,Light,2,44,Mumbai,Retail,Wallet,1
+3916,02-12-2025,Customer_188,Highlighter,MAC,Peach,1,25,Chennai,Online,Cash,4
+3597,17-01-2025,Customer_284,Concealer,L'Oréal,Transparent,3,48,Hyderabad,Distributor,Cash,3
+3902,18-11-2025,Customer_79,Primer,Nykaa,Red,1,19,Mumbai,Distributor,UPI,1
+3539,20-11-2024,Customer_112,Foundation,MAC,Pink,5,100,Hyderabad,Retail,UPI,1
+3579,30-12-2024,Customer_119,Compact Powder,Nykaa,Peach,5,110,Hyderabad,Online,Card,2
+3623,12-02-2025,Customer_355,Primer,MAC,Nude,2,38,Mumbai,Online,Card,1
+3168,15-11-2023,Customer_109,Concealer,Huda Beauty,Dark,3,48,Hyderabad,Retail,Wallet,2
+3092,31-08-2023,Customer_362,Lipstick,Nykaa,Brown,3,36,Mumbai,Distributor,Card,3
+3926,12-12-2025,Customer_122,Concealer,Huda Beauty,Dark,4,64,Delhi,Retail,Wallet,2
+3109,17-09-2023,Customer_383,Lipstick,L'Oréal,Light,5,60,Mumbai,Online,Card,5
+3402,06-07-2024,Customer_316,Nail Polish,Fenty Beauty,Pink,5,40,Delhi,Online,Card,2
+3467,09-09-2024,Customer_296,Lipstick,Lakmé,Light,3,36,Bangalore,Retail,Card,3
+3573,24-12-2024,Customer_258,Nail Polish,Fenty Beauty,Brown,2,16,Bangalore,Retail,Cash,3
+3797,05-08-2025,Customer_208,Eyeliner,Huda Beauty,Coral,1,10,Chennai,Distributor,UPI,4
+3257,12-02-2024,Customer_172,Mascara,Maybelline,Light,5,75,Mumbai,Online,Cash,3
+3962,17-01-2026,Customer_217,Highlighter,Fenty Beauty,Nude,5,125,Hyderabad,Online,Cash,5
+3446,19-08-2024,Customer_212,Blush,Maybelline,Red,5,90,Bangalore,Retail,Cash,1
+3183,30-11-2023,Customer_124,Nail Polish,L'Oréal,Red,2,16,Mumbai,Online,Cash,5
+3400,04-07-2024,Customer_198,Lipstick,Nykaa,Red,1,12,Delhi,Retail,,5
+3598,18-01-2025,Customer_315,Foundation,Lakmé,Coral,2,40,Mumbai,Retail,Cash,3
+3013,13-06-2023,Customer_41,Nail Polish,Maybelline,Dark,3,24,Hyderabad,Retail,Cash,3
+3160,07-11-2023,Customer_239,Mascara,Huda Beauty,Transparent,1,15,Chennai,Retail,Cash,3
+3834,11-09-2025,Customer_261,Nail Polish,Huda Beauty,Pink,4,32,Delhi,Online,UPI,3
+3890,06-11-2025,Customer_128,Highlighter,Revlon,Red,4,100,Mumbai,Retail,Cash,5
+3463,05-09-2024,Customer_202,Foundation,Nykaa,Light,1,20,Delhi,Distributor,Cash,4
+3333,28-04-2024,Customer_48,Concealer,Revlon,Nude,1,16,Delhi,Online,Card,4
+3717,17-05-2025,Customer_19,,Revlon,Peach,5,80,Delhi,Online,Wallet,1
+3133,11-10-2023,,Nail Polish,Nykaa,Transparent,4,32,Delhi,Retail,UPI,2
+3126,04-10-2023,Customer_206,Foundation,L'Oréal,Medium,4,80,Mumbai,Retail,Card,5
+3096,04-09-2023,Customer_192,Concealer,Revlon,Light,4,64,Bangalore,Online,Card,3
+3659,20-03-2025,Customer_329,Highlighter,Huda Beauty,Nude,2,50,Chennai,Retail,UPI,3
+3046,16-07-2023,Customer_86,Nail Polish,Huda Beauty,Red,3,24,Delhi,Distributor,Card,1
+3246,01-02-2024,Customer_235,Compact Powder,MAC,Coral,1,22,Chennai,Distributor,Cash,2
+3658,19-03-2025,Customer_17,Highlighter,Lakmé,Transparent,5,125,Chennai,Online,Cash,5
+3335,30-04-2024,Customer_14,Highlighter,Lakmé,Peach,4,100,Chennai,Retail,Card,1
+3349,14-05-2024,Customer_46,Primer,Fenty Beauty,Pink,4,76,Bangalore,Online,Wallet,1
+3551,02-12-2024,Customer_176,Highlighter,Maybelline,Transparent,5,125,Mumbai,Distributor,Wallet,2
+3741,10-06-2025,Customer_140,Blush,Fenty Beauty,Pink,2,36,Hyderabad,Online,Cash,5
+3675,05-04-2025,Customer_255,Lipstick,Revlon,Red,1,12,Delhi,Retail,Wallet,5
+3359,24-05-2024,Customer_270,Foundation,Fenty Beauty,Transparent,2,40,Mumbai,Online,Card,2
+3217,03-01-2024,Customer_226,Blush,L'Oréal,Dark,5,90,Delhi,Distributor,UPI,2
+3764,03-07-2025,Customer_217,Mascara,Revlon,Light,4,60,Delhi,Retail,UPI,2
+3187,04-12-2023,Customer_112,Compact Powder,Maybelline,Light,2,44,Delhi,Retail,Cash,2
+3181,28-11-2023,Customer_380,Foundation,Maybelline,Coral,3,60,Chennai,Distributor,Wallet,2
+3955,10-01-2026,Customer_189,Nail Polish,Revlon,Peach,5,40,Hyderabad,Retail,,2
+3929,15-12-2025,Customer_27,Concealer,Nykaa,Red,4,64,Bangalore,Online,Card,5
+3451,24-08-2024,Customer_359,,Maybelline,Medium,4,60,Bangalore,Distributor,UPI,5
+3416,20-07-2024,Customer_346,Primer,Maybelline,Medium,1,19,Bangalore,Retail,Card,2
+3388,22-06-2024,Customer_243,Lipstick,Nykaa,Coral,5,60,Chennai,Distributor,Wallet,5
+3529,10-11-2024,Customer_100,Nail Polish,Maybelline,Brown,5,40,Delhi,Distributor,Card,5
+3708,08-05-2025,Customer_5,Nail Polish,MAC,Dark,1,8,Hyderabad,Distributor,Cash,4
+3633,22-02-2025,Customer_39,Highlighter,Fenty Beauty,Transparent,4,100,Delhi,Distributor,Card,1
+3199,16-12-2023,Customer_282,,L'Oréal,Pink,4,40,Bangalore,Retail,UPI,2
+3743,12-06-2025,Customer_356,Compact Powder,L'Oréal,Nude,5,110,Mumbai,Online,Wallet,4
+3356,21-05-2024,Customer_141,Concealer,MAC,Coral,5,80,Delhi,Retail,Cash,4
+3014,14-06-2023,Customer_230,Highlighter,Maybelline,Dark,3,75,Hyderabad,Distributor,Cash,3
+3839,16-09-2025,Customer_62,Concealer,L'Oréal,Transparent,5,80,Delhi,Retail,Wallet,4
+3913,29-11-2025,Customer_125,Eyeliner,MAC,Light,3,30,Delhi,Distributor,Cash,2
+3928,14-12-2025,Customer_363,Concealer,Nykaa,Dark,1,16,Mumbai,Online,Wallet,2
+3234,20-01-2024,Customer_396,Blush,Huda Beauty,Transparent,4,72,Mumbai,Online,UPI,5
+3163,10-11-2023,Customer_77,Concealer,Maybelline,Dark,5,80,Mumbai,Distributor,UPI,5
+3780,19-07-2025,Customer_380,Foundation,Fenty Beauty,Brown,4,80,Delhi,Distributor,Wallet,1
+3169,16-11-2023,Customer_167,Blush,Nykaa,Transparent,3,54,Bangalore,Retail,Cash,2
+3417,21-07-2024,Customer_57,Mascara,Lakmé,Dark,1,15,Delhi,Retail,Wallet,4
+3871,18-10-2025,Customer_250,Compact Powder,MAC,Medium,5,110,Mumbai,Online,Card,5
+3035,05-07-2023,Customer_299,Nail Polish,Lakmé,Medium,3,24,Chennai,Retail,Wallet,3
+3876,23-10-2025,Customer_278,Foundation,Nykaa,Pink,5,100,Delhi,Distributor,Card,1
+3832,09-09-2025,Customer_324,Blush,Nykaa,Medium,1,18,Delhi,Retail,Wallet,3
+3215,01-01-2024,Customer_224,Highlighter,Lakmé,Transparent,2,50,Mumbai,Retail,Cash,3
+3024,24-06-2023,Customer_120,Blush,Maybelline,Nude,3,54,Hyderabad,Distributor,UPI,2
+3811,19-08-2025,,Primer,Lakmé,Peach,1,19,Delhi,Distributor,UPI,1
+3649,10-03-2025,,Eyeliner,L'Oréal,Dark,1,10,Mumbai,Distributor,Wallet,1
+3796,04-08-2025,Customer_10,Nail Polish,Fenty Beauty,Pink,3,24,Delhi,Retail,Wallet,1
+3276,02-03-2024,Customer_89,Blush,Revlon,Brown,2,36,Chennai,Retail,Card,5
+3952,07-01-2026,Customer_206,Mascara,Huda Beauty,Pink,3,45,Delhi,Online,Cash,1
+3254,09-02-2024,Customer_80,Compact Powder,Nykaa,Peach,5,110,Mumbai,Online,Card,5
+3028,28-06-2023,Customer_28,Lipstick,Huda Beauty,Transparent,4,48,Chennai,Online,Cash,4
+3326,21-04-2024,Customer_324,Blush,Maybelline,Transparent,4,72,Delhi,Retail,Cash,3
+3316,11-04-2024,Customer_276,Compact Powder,Fenty Beauty,Peach,1,22,Hyderabad,Online,Cash,5
+3266,21-02-2024,Customer_69,Blush,Huda Beauty,Peach,2,36,Hyderabad,Distributor,Wallet,2
+3920,06-12-2025,Customer_168,Blush,L'Oréal,Dark,2,36,Mumbai,Retail,Wallet,4
+3059,29-07-2023,Customer_329,Nail Polish,Lakmé,Medium,5,40,Bangalore,Online,Wallet,5
+3854,01-10-2025,Customer_18,,Lakmé,Peach,2,38,Chennai,Retail,Wallet,4
+3813,21-08-2025,Customer_356,Lipstick,MAC,Pink,5,60,Delhi,Distributor,Card,3
+3340,05-05-2024,Customer_78,Primer,Fenty Beauty,Transparent,2,38,Chennai,Online,Wallet,1
+3581,01-01-2025,Customer_6,Highlighter,L'Oréal,Nude,2,50,Bangalore,Retail,Wallet,4
+3233,19-01-2024,Customer_303,Nail Polish,Maybelline,Peach,4,32,Bangalore,Retail,UPI,5
+3269,24-02-2024,Customer_288,Concealer,L'Oréal,Transparent,3,48,Bangalore,Online,Wallet,3
+3569,20-12-2024,Customer_271,Primer,MAC,Peach,1,19,Delhi,Online,Card,5
+3457,30-08-2024,Customer_212,Concealer,Lakmé,Dark,2,32,Hyderabad,Online,Wallet,3
+3524,05-11-2024,,Blush,Lakmé,Dark,5,90,Delhi,Retail,Wallet,3
+3766,05-07-2025,Customer_269,Eyeliner,L'Oréal,Pink,3,30,Chennai,Retail,UPI,1
+3951,06-01-2026,Customer_343,Compact Powder,L'Oréal,Brown,1,22,Delhi,Distributor,Wallet,1
+3375,09-06-2024,Customer_309,Highlighter,Revlon,Nude,3,75,Hyderabad,Online,Wallet,1
+3950,05-01-2026,Customer_348,Eyeliner,Nykaa,Medium,4,40,Delhi,Online,UPI,2
+3520,01-11-2024,Customer_262,Mascara,Nykaa,,1,15,Mumbai,Retail,Wallet,2
+3007,07-06-2023,,Highlighter,MAC,Pink,3,75,Hyderabad,Online,Cash,3
+3060,30-07-2023,,Lipstick,Revlon,Red,5,60,Mumbai,Online,UPI,3
+3589,09-01-2025,Customer_274,Eyeliner,Maybelline,Nude,2,20,Chennai,Online,Cash,2
+3892,08-11-2025,Customer_118,Nail Polish,MAC,Transparent,1,8,Bangalore,Retail,Card,2
+3229,15-01-2024,Customer_115,Highlighter,Lakmé,Red,2,50,Chennai,Retail,Card,4
+3859,06-10-2025,Customer_60,Eyeliner,Revlon,Coral,4,40,Bangalore,Online,Cash,1
+3760,29-06-2025,Customer_167,Mascara,Nykaa,Coral,2,30,Chennai,Online,UPI,3
+3786,25-07-2025,Customer_208,Blush,Maybelline,Coral,4,72,Bangalore,Retail,,1
+3885,01-11-2025,Customer_12,Primer,Huda Beauty,Peach,5,95,Delhi,Online,Wallet,3
+3491,03-10-2024,Customer_106,Nail Polish,Huda Beauty,Peach,2,16,Hyderabad,Online,Cash,2
+3238,24-01-2024,Customer_187,Nail Polish,MAC,Medium,3,24,Mumbai,Online,Card,5
+3543,24-11-2024,Customer_32,Blush,Fenty Beauty,Dark,3,54,Bangalore,Retail,Wallet,5
+3208,25-12-2023,Customer_175,Compact Powder,L'Oréal,Pink,2,44,Mumbai,Retail,,3
+3339,04-05-2024,Customer_176,Mascara,Huda Beauty,Peach,2,30,Chennai,Retail,Card,3
+3411,15-07-2024,Customer_128,Compact Powder,Revlon,Dark,3,66,Bangalore,Distributor,Cash,3
+3489,01-10-2024,Customer_364,Lipstick,Nykaa,Brown,2,24,Chennai,Retail,Card,5
+3957,12-01-2026,Customer_251,,Lakmé,Brown,3,66,Hyderabad,Online,Cash,5
+3511,23-10-2024,Customer_318,Nail Polish,Fenty Beauty,,1,8,Chennai,Online,Card,1
+3857,04-10-2025,,Compact Powder,Maybelline,Pink,3,66,Bangalore,Distributor,Wallet,5
+3700,30-04-2025,Customer_385,Nail Polish,Revlon,Nude,5,40,Bangalore,Distributor,Card,2
+3018,18-06-2023,Customer_145,Blush,Maybelline,Light,1,18,Bangalore,Online,Cash,1
+3799,07-08-2025,Customer_130,Highlighter,Nykaa,Transparent,1,25,Bangalore,Distributor,UPI,2
+3961,16-01-2026,,Nail Polish,L'Oréal,Peach,1,8,Hyderabad,Online,Card,4
+3056,26-07-2023,Customer_174,Nail Polish,L'Oréal,Peach,4,32,Bangalore,Retail,Cash,5
+3968,23-01-2026,Customer_258,Lipstick,Lakmé,Pink,2,24,Hyderabad,Retail,Wallet,1
+3934,20-12-2025,Customer_27,Compact Powder,L'Oréal,Light,3,66,Chennai,Distributor,Cash,3
+3823,31-08-2025,Customer_178,Compact Powder,Nykaa,Red,3,66,Delhi,Distributor,Wallet,4
+3680,10-04-2025,Customer_232,Compact Powder,Huda Beauty,Red,5,110,Bangalore,Online,Card,5
+3265,20-02-2024,Customer_225,Eyeliner,L'Oréal,Coral,3,30,Hyderabad,Online,Card,3
+3455,28-08-2024,Customer_290,,Nykaa,Medium,3,36,Bangalore,Online,UPI,3
+3499,11-10-2024,Customer_54,Mascara,Maybelline,Peach,5,75,Delhi,Retail,Wallet,1
+3213,30-12-2023,Customer_322,Lipstick,Fenty Beauty,Pink,2,24,Delhi,Distributor,UPI,4
+3736,05-06-2025,Customer_75,Foundation,Maybelline,Nude,3,60,Bangalore,Distributor,Wallet,4
+3895,11-11-2025,Customer_21,Nail Polish,Revlon,Nude,5,40,Chennai,Retail,Card,2
+3574,25-12-2024,Customer_109,Primer,Huda Beauty,Pink,5,95,Mumbai,Distributor,Wallet,5
+3278,04-03-2024,Customer_395,Concealer,L'Oréal,Brown,3,48,Delhi,Distributor,Wallet,5
+3004,04-06-2023,Customer_77,Foundation,Nykaa,Light,3,60,Bangalore,Retail,Wallet,3
+3644,05-03-2025,Customer_378,Concealer,Fenty Beauty,Dark,4,64,Hyderabad,Online,Wallet,5
+3087,26-08-2023,Customer_65,Blush,Nykaa,Red,4,72,Chennai,Online,Cash,5
+3444,17-08-2024,Customer_187,Nail Polish,Lakmé,Peach,4,32,Hyderabad,Distributor,Cash,4
+3253,08-02-2024,Customer_302,Nail Polish,Nykaa,Transparent,1,8,Hyderabad,Online,UPI,1
+3795,03-08-2025,Customer_280,Concealer,Maybelline,Nude,4,64,Hyderabad,Distributor,UPI,2
+3958,13-01-2026,Customer_27,,Revlon,Light,4,76,Chennai,Distributor,Cash,1
+3608,28-01-2025,Customer_87,Lipstick,Huda Beauty,Peach,3,36,Mumbai,Online,Wallet,4
+3544,25-11-2024,Customer_32,Lipstick,L'Oréal,Red,1,12,Chennai,Online,Card,5
+3778,17-07-2025,Customer_148,Highlighter,Nykaa,Nude,5,125,Delhi,Online,UPI,1
+3720,20-05-2025,Customer_272,Eyeliner,Nykaa,Dark,5,50,Chennai,Distributor,UPI,5
+3768,07-07-2025,Customer_357,Compact Powder,L'Oréal,Nude,2,44,Delhi,Distributor,Cash,3
+3029,29-06-2023,Customer_270,Mascara,Maybelline,,3,45,Mumbai,Distributor,Wallet,1
+3685,15-04-2025,Customer_149,Nail Polish,Fenty Beauty,Dark,3,24,Delhi,Distributor,Wallet,3
+3438,11-08-2024,Customer_70,Concealer,Revlon,Red,2,32,Bangalore,Distributor,Cash,4
+3889,05-11-2025,Customer_159,Foundation,Huda Beauty,Coral,5,100,Chennai,Online,Card,2
+3969,24-01-2026,Customer_251,Concealer,MAC,Medium,4,64,Bangalore,Distributor,Wallet,1
+3247,02-02-2024,Customer_179,Mascara,Fenty Beauty,Brown,3,45,Chennai,Retail,Cash,3
+3872,19-10-2025,Customer_393,Blush,Nykaa,Dark,5,90,Mumbai,Distributor,,3
+3542,23-11-2024,Customer_383,Foundation,Maybelline,Nude,1,20,Mumbai,Retail,Wallet,1
+3824,01-09-2025,Customer_142,Highlighter,MAC,Red,2,50,Mumbai,Retail,UPI,1
+3114,22-09-2023,Customer_127,Foundation,Huda Beauty,Coral,2,40,Chennai,Retail,Cash,1
+3509,21-10-2024,Customer_388,Highlighter,Huda Beauty,Medium,1,25,Hyderabad,Distributor,Wallet,3
+3689,19-04-2025,Customer_34,Mascara,MAC,Red,2,30,Chennai,Retail,UPI,5
+3495,07-10-2024,Customer_257,Highlighter,Fenty Beauty,Brown,4,100,Bangalore,Distributor,Cash,5
+3773,12-07-2025,Customer_75,Eyeliner,Revlon,Dark,1,10,Mumbai,Distributor,Card,1
+3747,16-06-2025,Customer_58,Primer,Lakmé,Medium,2,38,Delhi,Online,Card,4
+3115,23-09-2023,Customer_182,Concealer,L'Oréal,Light,2,32,Chennai,Retail,UPI,5
+3909,25-11-2025,Customer_295,Compact Powder,MAC,Dark,3,66,Hyderabad,Retail,Cash,3
+3021,21-06-2023,Customer_4,Nail Polish,Fenty Beauty,Pink,3,24,Delhi,Distributor,Cash,1
+3412,16-07-2024,Customer_43,Blush,Maybelline,Dark,5,90,Bangalore,Retail,UPI,4
+3586,06-01-2025,Customer_107,Compact Powder,MAC,Transparent,5,110,Hyderabad,Retail,Card,3
+3268,23-02-2024,Customer_71,Highlighter,MAC,Brown,1,25,Mumbai,Distributor,Wallet,1
+3423,27-07-2024,Customer_124,Foundation,Nykaa,Red,2,40,Hyderabad,Retail,UPI,2
+3606,26-01-2025,Customer_323,Mascara,MAC,Medium,1,15,Delhi,Distributor,Cash,4
+3077,16-08-2023,Customer_349,Eyeliner,MAC,Light,5,50,Chennai,Online,Wallet,2
+3611,31-01-2025,Customer_148,Concealer,Maybelline,Pink,4,64,Delhi,Retail,Card,4
+3136,14-10-2023,Customer_372,Primer,L'Oréal,Brown,5,95,Mumbai,Online,Card,5
+3836,13-09-2025,Customer_397,Foundation,Huda Beauty,Transparent,4,80,Hyderabad,Distributor,Card,2
+3497,09-10-2024,Customer_86,Compact Powder,Lakmé,Peach,4,88,Hyderabad,Distributor,Cash,3
+3972,27-01-2026,Customer_294,Foundation,Nykaa,Transparent,3,60,Hyderabad,Online,,4
+3705,05-05-2025,Customer_63,Primer,Fenty Beauty,Brown,2,38,Hyderabad,Retail,UPI,2
+3015,15-06-2023,Customer_358,Nail Polish,Nykaa,Transparent,1,8,Hyderabad,Online,UPI,3
+3063,02-08-2023,Customer_104,Foundation,L'Oréal,Nude,1,20,Bangalore,Online,Cash,1
+3515,27-10-2024,Customer_77,Highlighter,Nykaa,Nude,1,25,Hyderabad,Online,Cash,1
+3963,18-01-2026,Customer_53,,Huda Beauty,Brown,4,72,Delhi,Distributor,UPI,2
+3640,01-03-2025,Customer_303,Eyeliner,MAC,Pink,5,50,Chennai,Distributor,UPI,4
+3240,26-01-2024,Customer_63,Foundation,Huda Beauty,Brown,2,40,Mumbai,Distributor,Cash,2
+3448,21-08-2024,Customer_267,Mascara,Fenty Beauty,Red,4,60,Bangalore,Online,Cash,2
+3891,07-11-2025,Customer_388,Compact Powder,L'Oréal,Dark,4,88,Hyderabad,Distributor,UPI,4
+3863,10-10-2025,Customer_167,Primer,Nykaa,Pink,5,95,Mumbai,Distributor,Cash,1
+3415,19-07-2024,Customer_162,Foundation,Fenty Beauty,Coral,4,80,Delhi,Retail,Wallet,5
+3125,03-10-2023,Customer_285,Nail Polish,Fenty Beauty,Nude,4,32,Delhi,Online,Wallet,1
+3301,27-03-2024,Customer_173,Highlighter,Lakmé,,1,25,Bangalore,Retail,UPI,4
+3248,03-02-2024,Customer_126,Lipstick,Maybelline,Peach,1,12,Hyderabad,Distributor,Card,3
+3921,07-12-2025,,,Huda Beauty,Dark,5,40,Bangalore,Distributor,UPI,5
+3940,26-12-2025,Customer_108,Eyeliner,Maybelline,Peach,1,10,Mumbai,Retail,Card,2
+3352,17-05-2024,Customer_316,Foundation,Nykaa,Transparent,1,20,Mumbai,Distributor,Card,1
+3017,17-06-2023,Customer_213,Compact Powder,Lakmé,Pink,5,110,Delhi,Online,Wallet,3
+3840,17-09-2025,,Blush,L'Oréal,Dark,2,36,Hyderabad,Retail,Wallet,1
+3219,05-01-2024,Customer_109,Nail Polish,L'Oréal,Nude,3,24,Chennai,Distributor,Wallet,4
+3317,12-04-2024,Customer_28,Mascara,Nykaa,Medium,3,45,Hyderabad,Distributor,Card,5
+3709,09-05-2025,Customer_161,Nail Polish,Fenty Beauty,Dark,5,40,Chennai,Retail,Wallet,3
+3704,04-05-2025,Customer_390,Blush,Maybelline,Red,1,18,Bangalore,Distributor,Wallet,3
+3280,06-03-2024,Customer_200,Lipstick,Lakmé,Light,3,36,Hyderabad,Distributor,Card,2
+3120,28-09-2023,Customer_9,Primer,Huda Beauty,Brown,1,19,Mumbai,Online,Wallet,4
+3026,26-06-2023,Customer_290,Concealer,MAC,Transparent,5,80,Bangalore,Distributor,,4
+3086,25-08-2023,Customer_111,Eyeliner,Maybelline,Transparent,4,40,Mumbai,Online,Cash,5
+3228,14-01-2024,,Mascara,Revlon,Medium,2,30,Delhi,Distributor,Wallet,1
+3102,10-09-2023,Customer_285,Lipstick,Revlon,Red,1,12,Mumbai,Distributor,UPI,1
+3284,10-03-2024,Customer_43,Concealer,Nykaa,Red,2,32,Delhi,Retail,Cash,1
+3500,12-10-2024,Customer_12,Mascara,Revlon,Peach,2,30,Mumbai,Online,Wallet,3
+3436,09-08-2024,Customer_366,Highlighter,Lakmé,Dark,2,50,Hyderabad,Distributor,Wallet,1
+3602,22-01-2025,Customer_204,Lipstick,L'Oréal,Transparent,1,12,Chennai,Online,Cash,2
+3376,10-06-2024,Customer_180,Blush,Huda Beauty,Red,1,18,Delhi,Distributor,UPI,3
+3476,18-09-2024,Customer_81,Eyeliner,Fenty Beauty,Light,5,50,Hyderabad,Distributor,Cash,1
+3040,10-07-2023,Customer_299,Nail Polish,MAC,Brown,2,16,Hyderabad,Retail,Card,1
+3838,15-09-2025,Customer_269,Mascara,MAC,Peach,3,45,Delhi,Retail,Cash,4
+3753,22-06-2025,Customer_350,Mascara,Maybelline,Coral,5,75,Hyderabad,Distributor,UPI,5
+3941,27-12-2025,Customer_367,Blush,Revlon,Nude,5,90,Mumbai,Distributor,Wallet,4
+3989,13-02-2026,Customer_362,,L'Oréal,Brown,2,24,Mumbai,Distributor,Cash,4
+3119,27-09-2023,Customer_143,Eyeliner,Fenty Beauty,Peach,5,50,Delhi,Online,Card,4
+3738,07-06-2025,Customer_227,,Maybelline,Peach,3,54,Bangalore,Distributor,Card,2
+3528,09-11-2024,Customer_59,Concealer,L'Oréal,Nude,5,80,Delhi,Distributor,Cash,2
+3145,23-10-2023,Customer_14,Compact Powder,Nykaa,Transparent,5,110,Delhi,Distributor,Wallet,4
+3307,02-04-2024,Customer_206,Nail Polish,Revlon,Brown,2,16,Delhi,Retail,UPI,2
+3143,21-10-2023,Customer_244,Mascara,Huda Beauty,Light,1,15,Bangalore,Online,UPI,3
+3232,18-01-2024,Customer_200,Eyeliner,Huda Beauty,Coral,4,40,Hyderabad,Online,Cash,1
+3694,24-04-2025,Customer_356,Lipstick,MAC,,3,36,Mumbai,Online,Cash,3
+3682,12-04-2025,Customer_139,Concealer,Lakmé,Transparent,2,32,Chennai,Online,Cash,2
+3112,20-09-2023,Customer_136,Blush,Lakmé,Light,5,90,Mumbai,Distributor,Card,3
+3672,02-04-2025,Customer_346,Nail Polish,Lakmé,Coral,1,8,Bangalore,Retail,Wallet,1
+3739,08-06-2025,,Mascara,Nykaa,Red,3,45,Bangalore,Online,Wallet,4
+3603,23-01-2025,Customer_300,Concealer,L'Oréal,Medium,5,80,Hyderabad,Online,Wallet,3
+4000,24-02-2026,Customer_261,Foundation,Maybelline,Transparent,1,20,Bangalore,Retail,Cash,2
+3262,17-02-2024,,,Maybelline,Light,2,20,Chennai,Distributor,Cash,5
+3942,28-12-2025,Customer_152,Eyeliner,Nykaa,Red,3,30,Chennai,Retail,Cash,4
+3582,02-01-2025,Customer_12,Highlighter,MAC,Light,1,25,Bangalore,Distributor,,4
+3975,30-01-2026,Customer_197,Foundation,L'Oréal,Red,5,100,Hyderabad,Online,Card,4
+3260,15-02-2024,Customer_245,Eyeliner,Fenty Beauty,Coral,4,40,Hyderabad,Online,UPI,2
+3358,23-05-2024,,Highlighter,Huda Beauty,Red,5,125,Chennai,Retail,Card,5
+3074,13-08-2023,Customer_16,Compact Powder,L'Oréal,Medium,5,110,Bangalore,Distributor,Card,2
+3150,28-10-2023,Customer_294,Highlighter,Huda Beauty,Transparent,5,125,Hyderabad,Distributor,Cash,5
+3282,08-03-2024,Customer_363,Primer,L'Oréal,Medium,1,19,Bangalore,Online,Cash,1
+3453,26-08-2024,Customer_13,Foundation,L'Oréal,Light,3,60,Mumbai,Online,Wallet,4
+3706,06-05-2025,Customer_64,Blush,Fenty Beauty,Light,2,36,Chennai,Retail,Card,5
+3558,09-12-2024,Customer_266,,MAC,Red,1,8,Bangalore,Online,Cash,1
+3793,01-08-2025,Customer_60,Eyeliner,Nykaa,Red,3,30,Chennai,Retail,Wallet,1
+3331,26-04-2024,Customer_149,Concealer,Revlon,Coral,1,16,Mumbai,Retail,Wallet,3
+3674,04-04-2025,Customer_317,Primer,L'Oréal,Brown,5,95,Hyderabad,Online,,5
+3101,09-09-2023,Customer_203,Lipstick,Revlon,Light,5,60,Chennai,Distributor,Card,1
+3427,31-07-2024,Customer_85,,L'Oréal,Red,5,50,Hyderabad,Online,Cash,4
+3810,18-08-2025,Customer_347,Primer,Huda Beauty,Dark,1,19,Mumbai,Online,Card,1
+3746,15-06-2025,Customer_227,Highlighter,Revlon,Light,4,100,Delhi,Retail,Cash,5
+3329,24-04-2024,Customer_369,Nail Polish,Fenty Beauty,Pink,5,40,Bangalore,Online,Card,2
+3123,01-10-2023,Customer_330,Nail Polish,MAC,Pink,3,24,Bangalore,Retail,Cash,2
+3299,25-03-2024,Customer_199,Highlighter,MAC,Nude,4,100,Bangalore,Retail,Cash,4
+3437,10-08-2024,Customer_138,Eyeliner,Maybelline,Pink,5,50,Hyderabad,Online,UPI,3
+3164,11-11-2023,Customer_196,Mascara,Huda Beauty,Pink,1,15,Bangalore,Online,Card,5
+3308,03-04-2024,Customer_202,Highlighter,MAC,Medium,2,50,Hyderabad,Online,UPI,5
+3566,17-12-2024,Customer_29,Concealer,Revlon,Pink,2,32,Hyderabad,Distributor,Card,3
+3987,11-02-2026,Customer_90,Compact Powder,Revlon,Brown,5,110,Bangalore,Online,Card,4
+3868,15-10-2025,Customer_40,Mascara,Revlon,Nude,4,60,Delhi,Retail,Wallet,4
+3809,17-08-2025,Customer_348,Compact Powder,Huda Beauty,Brown,4,88,Delhi,Online,Card,5
+3105,13-09-2023,Customer_332,Foundation,Fenty Beauty,Light,1,20,Delhi,Distributor,,3
+3447,20-08-2024,Customer_264,Highlighter,L'Oréal,Transparent,1,25,Bangalore,Distributor,,5
+3556,07-12-2024,Customer_125,Mascara,Fenty Beauty,Nude,1,15,Hyderabad,Retail,Card,3
+3749,18-06-2025,Customer_369,Mascara,Revlon,Pink,4,60,Hyderabad,Distributor,Wallet,4
+3095,03-09-2023,Customer_56,Highlighter,MAC,Transparent,3,75,Mumbai,Online,Card,3
+3587,07-01-2025,Customer_37,Compact Powder,L'Oréal,Dark,1,22,Mumbai,Retail,Wallet,5
+3770,09-07-2025,Customer_355,Highlighter,Nykaa,Pink,3,75,Hyderabad,Retail,Cash,2
+3646,07-03-2025,Customer_196,Concealer,Huda Beauty,Pink,4,64,Mumbai,Distributor,Cash,2
+3486,28-09-2024,Customer_157,Compact Powder,L'Oréal,Pink,2,44,Chennai,Online,UPI,3
+3470,12-09-2024,Customer_11,Compact Powder,L'Oréal,Peach,3,66,Bangalore,Online,Card,5
+3273,28-02-2024,Customer_323,Lipstick,Revlon,Coral,4,48,Delhi,Distributor,Wallet,1
+3471,13-09-2024,Customer_374,Highlighter,Maybelline,Brown,3,75,Chennai,Distributor,Cash,5
+3750,19-06-2025,Customer_69,,Huda Beauty,Nude,3,30,Chennai,Distributor,Wallet,1
+3350,15-05-2024,Customer_363,Nail Polish,Maybelline,Light,4,32,Chennai,Distributor,Card,2
+3600,20-01-2025,,Eyeliner,L'Oréal,Nude,1,10,Hyderabad,Retail,Cash,2
+3843,20-09-2025,Customer_30,Blush,Maybelline,Peach,5,90,Bangalore,Online,Wallet,4
+3409,13-07-2024,Customer_27,Concealer,Maybelline,Peach,2,32,Mumbai,Retail,Cash,4
+3405,09-07-2024,Customer_210,Eyeliner,L'Oréal,Coral,2,20,Mumbai,Online,UPI,1
+3294,20-03-2024,Customer_11,Primer,Huda Beauty,Pink,5,95,Hyderabad,Retail,Cash,1
+3141,19-10-2023,Customer_124,Compact Powder,Revlon,,1,22,Mumbai,Retail,Wallet,5
+3245,31-01-2024,Customer_298,Compact Powder,Maybelline,Medium,3,66,Delhi,Online,Cash,2
+3681,11-04-2025,Customer_25,Foundation,Huda Beauty,Red,4,80,Bangalore,Distributor,Wallet,2
+3407,11-07-2024,Customer_349,Primer,Fenty Beauty,Pink,5,95,Bangalore,Retail,Cash,2
+3192,09-12-2023,Customer_105,Eyeliner,Revlon,Dark,3,30,Hyderabad,Online,Wallet,1
+3241,27-01-2024,Customer_321,Concealer,Lakmé,Nude,1,16,Hyderabad,Online,Wallet,3
+3967,22-01-2026,Customer_191,Blush,Huda Beauty,Transparent,4,72,Chennai,Distributor,Wallet,4
+3726,26-05-2025,Customer_17,Primer,Maybelline,Nude,1,19,Hyderabad,Distributor,UPI,1
+3719,19-05-2025,Customer_184,Concealer,Huda Beauty,Nude,1,16,Bangalore,Distributor,Card,1
+3296,22-03-2024,Customer_180,Mascara,L'Oréal,Coral,5,75,Chennai,Online,Cash,3
+3171,18-11-2023,Customer_236,Highlighter,Fenty Beauty,Red,5,125,Delhi,Online,UPI,5
+3508,20-10-2024,Customer_216,Foundation,Lakmé,Pink,4,80,Bangalore,Online,Card,1
+3530,11-11-2024,Customer_255,Primer,MAC,Pink,3,57,Hyderabad,Distributor,Cash,4
+3242,28-01-2024,Customer_260,Compact Powder,Lakmé,,1,22,Hyderabad,Online,Cash,2
+3078,17-08-2023,Customer_29,Blush,MAC,Medium,3,54,Delhi,Online,Wallet,1
+3954,09-01-2026,Customer_41,Concealer,Revlon,Pink,1,16,Mumbai,Retail,UPI,4
+3277,03-03-2024,Customer_133,Nail Polish,Nykaa,Brown,1,8,Mumbai,Distributor,UPI,3
+3399,03-07-2024,Customer_61,Foundation,Nykaa,Pink,1,20,Hyderabad,Online,Cash,4
+3124,02-10-2023,Customer_140,Mascara,Nykaa,Medium,1,15,Chennai,Retail,Cash,4
+3130,08-10-2023,Customer_170,Concealer,Huda Beauty,Red,3,48,Delhi,Retail,Card,1
+3699,29-04-2025,Customer_66,Eyeliner,Nykaa,Pink,5,50,Chennai,Distributor,Card,1
+3590,10-01-2025,Customer_334,Lipstick,Maybelline,,2,24,Hyderabad,Online,Wallet,3
+3828,05-09-2025,Customer_233,Concealer,Nykaa,Red,3,48,Delhi,Online,Cash,5
+3369,03-06-2024,Customer_40,Lipstick,Fenty Beauty,Pink,3,36,Chennai,Distributor,Cash,5
+3964,19-01-2026,Customer_288,Foundation,MAC,Peach,1,20,Bangalore,Online,Wallet,3
+3610,30-01-2025,Customer_123,Highlighter,Lakmé,Dark,1,25,Chennai,Distributor,Cash,3
+3632,21-02-2025,Customer_136,,Nykaa,Pink,4,76,Delhi,Distributor,UPI,4
+3722,22-05-2025,Customer_292,Lipstick,Nykaa,Peach,5,60,Chennai,Distributor,,5
+3454,27-08-2024,Customer_218,Eyeliner,Maybelline,Peach,2,20,Delhi,Retail,Wallet,3
+3866,13-10-2025,Customer_140,,L'Oréal,Transparent,4,48,Bangalore,Retail,Cash,3
+3132,10-10-2023,,Lipstick,Fenty Beauty,Peach,3,36,Hyderabad,Distributor,Cash,3
+3360,25-05-2024,Customer_330,Compact Powder,Nykaa,Pink,1,22,Hyderabad,Online,Card,1
+3283,09-03-2024,Customer_269,Primer,Fenty Beauty,Coral,4,76,Mumbai,Retail,Wallet,1
+3431,04-08-2024,Customer_176,Highlighter,Lakmé,,2,50,Bangalore,Retail,UPI,4
+3894,10-11-2025,Customer_61,Primer,L'Oréal,,3,57,Mumbai,Retail,UPI,3
+3547,28-11-2024,Customer_214,Lipstick,Maybelline,Dark,1,12,Chennai,Retail,Cash,2
+3592,12-01-2025,,Nail Polish,Lakmé,Red,4,32,Bangalore,Retail,Cash,5
+3787,26-07-2025,Customer_74,Mascara,Revlon,Nude,3,45,Hyderabad,Distributor,UPI,4
+3779,18-07-2025,Customer_41,Blush,MAC,Nude,1,18,Chennai,Distributor,Cash,3
+3802,10-08-2025,Customer_372,Foundation,Fenty Beauty,Red,5,100,Hyderabad,Distributor,,1
+3831,08-09-2025,,Eyeliner,Lakmé,Peach,5,50,Mumbai,Distributor,Cash,3
+3901,17-11-2025,Customer_213,,L'Oréal,Pink,1,20,Mumbai,Online,Card,1
+3005,05-06-2023,Customer_324,Lipstick,L'Oréal,,4,48,Delhi,Retail,Wallet,3
+3292,18-03-2024,Customer_171,Primer,Fenty Beauty,,1,19,Chennai,Distributor,Cash,2
+3664,25-03-2025,Customer_361,Lipstick,Nykaa,Light,4,48,Mumbai,Online,Wallet,5
+3501,13-10-2024,Customer_35,Concealer,Lakmé,Red,4,64,Bangalore,Online,Cash,4
+3978,02-02-2026,Customer_131,Eyeliner,L'Oréal,Peach,5,50,Chennai,Distributor,Wallet,2
+3757,26-06-2025,,Foundation,Huda Beauty,Dark,5,100,Chennai,Retail,Cash,2
+3212,29-12-2023,Customer_213,Concealer,Revlon,Coral,5,80,Bangalore,Distributor,Wallet,2
+3404,08-07-2024,Customer_214,Nail Polish,Revlon,Medium,5,40,Mumbai,Retail,UPI,1
+3472,14-09-2024,Customer_236,Eyeliner,Revlon,Transparent,4,40,Hyderabad,Retail,Card,2
+3688,18-04-2025,Customer_320,Primer,Nykaa,Dark,4,76,Mumbai,Online,Card,3
+3068,07-08-2023,Customer_227,Nail Polish,Nykaa,Transparent,3,24,Mumbai,Retail,UPI,5
+3469,11-09-2024,Customer_157,Concealer,Revlon,Nude,5,80,Hyderabad,Online,Card,2
+3318,13-04-2024,Customer_182,Primer,Fenty Beauty,Brown,5,95,Chennai,Retail,UPI,5
+3698,28-04-2025,Customer_245,Foundation,Nykaa,Light,1,20,Hyderabad,Retail,Cash,1
+3206,23-12-2023,Customer_63,Concealer,Huda Beauty,Red,2,32,Delhi,Distributor,Wallet,2
+3985,09-02-2026,Customer_340,Compact Powder,Nykaa,Nude,5,110,Chennai,Online,Wallet,4
+3835,12-09-2025,Customer_90,Mascara,Fenty Beauty,Peach,5,75,Delhi,Distributor,Wallet,4
+3536,17-11-2024,Customer_134,Blush,Huda Beauty,Light,5,90,Hyderabad,Retail,UPI,1
+3911,27-11-2025,Customer_148,Nail Polish,Fenty Beauty,Pink,4,32,Chennai,Online,Cash,2
+3748,17-06-2025,Customer_85,Lipstick,Huda Beauty,Medium,5,60,Chennai,Distributor,Wallet,2
+3461,03-09-2024,Customer_45,Nail Polish,Huda Beauty,Transparent,1,8,Bangalore,Online,Cash,4
+3647,08-03-2025,Customer_238,Eyeliner,Maybelline,Nude,4,40,Mumbai,Distributor,Cash,5
+3103,11-09-2023,Customer_189,Primer,Fenty Beauty,Brown,5,95,Hyderabad,Online,Wallet,3
+3875,22-10-2025,Customer_269,Compact Powder,Revlon,Peach,2,44,Hyderabad,Distributor,Cash,2
+3146,24-10-2023,Customer_254,Highlighter,L'Oréal,Nude,3,75,Chennai,Distributor,,1
+3113,21-09-2023,Customer_7,Concealer,Lakmé,Coral,3,48,Chennai,Online,Cash,3
+3371,05-06-2024,Customer_28,Concealer,Huda Beauty,Medium,5,80,Delhi,Online,Wallet,1
+3676,06-04-2025,Customer_375,Highlighter,Maybelline,,2,50,Hyderabad,Retail,Card,2
+3442,15-08-2024,Customer_27,Blush,L'Oréal,Red,4,72,Hyderabad,Distributor,Wallet,4
+3094,02-09-2023,Customer_194,Nail Polish,Maybelline,Peach,5,40,Chennai,Online,UPI,5
+3222,08-01-2024,Customer_319,Foundation,Huda Beauty,Medium,5,100,Hyderabad,Online,Wallet,3
+3450,23-08-2024,Customer_136,Blush,L'Oréal,Peach,5,90,Delhi,Retail,UPI,2
+3755,24-06-2025,Customer_341,Eyeliner,Huda Beauty,Pink,5,50,Chennai,Online,UPI,1
+3226,12-01-2024,Customer_168,Compact Powder,Revlon,Pink,1,22,Hyderabad,Distributor,UPI,5
+3561,12-12-2024,Customer_352,Highlighter,L'Oréal,Dark,1,25,Chennai,Online,UPI,4
+3062,01-08-2023,Customer_26,,MAC,Red,1,22,Chennai,Retail,UPI,5
+3420,24-07-2024,Customer_274,Highlighter,Huda Beauty,Red,4,100,Delhi,Online,Wallet,5
+3430,03-08-2024,Customer_103,Blush,L'Oréal,Light,1,18,Mumbai,Distributor,Wallet,5
+3394,28-06-2024,Customer_142,,Fenty Beauty,Brown,4,88,Delhi,Distributor,Wallet,5
+3116,24-09-2023,Customer_268,Highlighter,Lakmé,Peach,5,125,Delhi,Online,Wallet,3
+3256,11-02-2024,Customer_244,Foundation,Huda Beauty,Transparent,1,20,Hyderabad,Retail,UPI,4
+3149,27-10-2023,,Nail Polish,Maybelline,Medium,1,8,Mumbai,Online,UPI,2
+3879,26-10-2025,Customer_202,Highlighter,Huda Beauty,Brown,4,100,Delhi,Retail,Cash,1
+3630,19-02-2025,Customer_43,Mascara,Lakmé,Transparent,3,45,Mumbai,Online,UPI,3
+3179,26-11-2023,Customer_122,Concealer,Nykaa,Dark,5,80,Delhi,Online,Card,1
+3546,27-11-2024,Customer_207,Blush,Lakmé,Transparent,3,54,Bangalore,Online,Wallet,2
+3721,21-05-2025,Customer_9,Nail Polish,Huda Beauty,Pink,5,40,Delhi,Retail,,5
+3783,22-07-2025,Customer_285,Lipstick,L'Oréal,Nude,3,36,Mumbai,Distributor,UPI,1
+3293,19-03-2024,Customer_27,Primer,Maybelline,Coral,4,76,Mumbai,Distributor,Wallet,2
+3990,14-02-2026,Customer_275,Blush,Maybelline,Peach,1,18,Chennai,Retail,Cash,2
+3487,29-09-2024,Customer_199,Primer,Maybelline,Light,3,57,Bangalore,Retail,Wallet,4
+3065,04-08-2023,Customer_190,Lipstick,L'Oréal,Light,3,36,Bangalore,Distributor,Card,1
+3314,09-04-2024,Customer_209,Highlighter,MAC,Peach,2,50,Hyderabad,Distributor,Card,2
+3131,09-10-2023,Customer_180,Mascara,Nykaa,Medium,2,30,Delhi,Distributor,Wallet,1
+3932,18-12-2025,Customer_285,Primer,Lakmé,Peach,3,57,Hyderabad,Distributor,UPI,3
+3883,30-10-2025,Customer_130,Lipstick,Maybelline,Transparent,2,24,Mumbai,Distributor,Cash,3
+3034,04-07-2023,Customer_381,Highlighter,Maybelline,,5,125,Hyderabad,Online,Cash,3
+3629,18-02-2025,Customer_49,Compact Powder,Maybelline,Light,2,44,Bangalore,Online,,1
+3937,23-12-2025,Customer_373,Foundation,Fenty Beauty,,5,100,Mumbai,Retail,Card,1
+3452,25-08-2024,Customer_386,Compact Powder,Nykaa,Pink,5,110,Hyderabad,Online,Cash,4
+3221,07-01-2024,Customer_395,Foundation,Maybelline,Coral,4,80,Hyderabad,Distributor,Cash,5
+3037,07-07-2023,Customer_336,Foundation,Maybelline,Peach,1,20,Chennai,Distributor,Wallet,2
+3888,04-11-2025,Customer_354,Blush,Revlon,Pink,1,18,Hyderabad,Online,Cash,1
+3365,30-05-2024,,Primer,Lakmé,Transparent,5,95,Mumbai,Retail,Cash,1
+3182,29-11-2023,Customer_190,Foundation,L'Oréal,Brown,3,60,Delhi,Retail,Wallet,5
+3061,31-07-2023,Customer_272,Highlighter,Fenty Beauty,Brown,3,75,Delhi,Online,,1
+3460,02-09-2024,Customer_347,Mascara,Huda Beauty,Dark,5,75,Mumbai,Online,UPI,3
+3261,16-02-2024,Customer_134,Highlighter,Huda Beauty,Red,4,100,Hyderabad,Online,Wallet,4
+3324,19-04-2024,Customer_280,Foundation,Lakmé,Peach,4,80,Delhi,Online,Card,5
+3406,10-07-2024,Customer_271,Highlighter,L'Oréal,Medium,3,75,Bangalore,Retail,UPI,1
+3250,05-02-2024,Customer_106,Foundation,Maybelline,,4,80,Delhi,Distributor,Card,3
+3607,27-01-2025,Customer_217,Primer,Revlon,Dark,1,19,Mumbai,Distributor,Wallet,5
+3148,26-10-2023,Customer_263,Highlighter,Fenty Beauty,Pink,1,25,Delhi,Distributor,Card,3
+3806,14-08-2025,Customer_87,Blush,L'Oréal,Medium,5,90,Hyderabad,Online,Cash,2
+3218,04-01-2024,Customer_239,Foundation,Fenty Beauty,Dark,4,80,Chennai,Distributor,Cash,2
+3855,02-10-2025,Customer_203,Blush,Lakmé,Pink,4,72,Delhi,Retail,UPI,1
+3761,30-06-2025,Customer_112,Lipstick,MAC,Medium,1,12,Hyderabad,Distributor,UPI,1
+3805,13-08-2025,Customer_115,Compact Powder,Lakmé,Transparent,1,22,Hyderabad,Distributor,Wallet,2
+3089,28-08-2023,Customer_378,Eyeliner,Nykaa,Medium,3,30,Hyderabad,Retail,Cash,1
+3527,08-11-2024,Customer_221,Mascara,Maybelline,Light,3,45,Chennai,Online,Card,5
+3816,24-08-2025,Customer_98,Compact Powder,MAC,Transparent,2,44,Hyderabad,Distributor,Card,5
+3683,13-04-2025,,Compact Powder,Huda Beauty,Coral,2,44,Mumbai,Distributor,UPI,2
+3384,18-06-2024,Customer_393,Blush,Huda Beauty,Peach,3,54,Chennai,Retail,Cash,3
+3867,14-10-2025,Customer_148,Lipstick,Revlon,,3,36,Delhi,Retail,UPI,5
+3263,18-02-2024,Customer_227,Mascara,Huda Beauty,Peach,2,30,Bangalore,Distributor,Cash,4
+3771,10-07-2025,Customer_175,Compact Powder,Fenty Beauty,Brown,3,66,Chennai,Online,Cash,4
+3660,21-03-2025,Customer_111,Primer,Lakmé,Medium,4,76,Chennai,Online,Wallet,2
+3815,23-08-2025,Customer_5,Foundation,MAC,Brown,2,40,Chennai,Retail,Card,3
+3842,19-09-2025,Customer_58,Lipstick,Nykaa,Red,3,36,Chennai,Distributor,Wallet,2
+3100,08-09-2023,Customer_13,Lipstick,L'Oréal,Dark,1,12,Hyderabad,Distributor,Wallet,3
+3209,26-12-2023,Customer_304,Mascara,Revlon,Brown,2,30,Bangalore,Online,Cash,2
+3545,26-11-2024,Customer_34,Foundation,Lakmé,Transparent,3,60,Mumbai,Online,UPI,3
+3512,24-10-2024,Customer_40,Foundation,Revlon,Brown,4,80,Delhi,Retail,Card,2
+3010,10-06-2023,Customer_11,Concealer,Fenty Beauty,Pink,4,64,Delhi,Online,Wallet,2
+3931,17-12-2025,Customer_296,Eyeliner,MAC,Pink,1,10,Hyderabad,Retail,Card,5
+3440,13-08-2024,Customer_345,Foundation,Huda Beauty,Dark,4,80,Chennai,Online,Wallet,2
+3661,22-03-2025,Customer_145,Concealer,Lakmé,Dark,2,32,Delhi,Online,Card,1
+3475,17-09-2024,Customer_134,Primer,Fenty Beauty,Medium,1,19,Chennai,Distributor,UPI,5
+3609,29-01-2025,Customer_233,Lipstick,Maybelline,Peach,2,24,Mumbai,Retail,Card,3
+3772,11-07-2025,Customer_21,Blush,Lakmé,Medium,4,72,Chennai,Distributor,Cash,4
+3354,19-05-2024,Customer_385,Foundation,MAC,Light,4,80,Chennai,Online,Cash,2
+3723,23-05-2025,Customer_289,Compact Powder,Fenty Beauty,Peach,4,88,Hyderabad,Online,UPI,3
+3910,26-11-2025,Customer_355,Compact Powder,Lakmé,Pink,3,66,Mumbai,Retail,Card,1
+3088,27-08-2023,Customer_165,Foundation,Nykaa,Dark,1,20,Hyderabad,Retail,Wallet,2
+3627,16-02-2025,Customer_213,Mascara,Maybelline,Dark,1,15,Chennai,Retail,Cash,2
+3154,01-11-2023,Customer_14,Primer,MAC,Light,1,19,Hyderabad,Distributor,Wallet,2
+3337,02-05-2024,Customer_60,Compact Powder,Lakmé,Medium,5,110,Delhi,Distributor,Cash,5
+3203,20-12-2023,Customer_162,Highlighter,MAC,Light,1,25,Mumbai,Retail,Card,3
+3645,06-03-2025,Customer_330,Mascara,MAC,Dark,5,75,Hyderabad,Retail,UPI,5
+3474,16-09-2024,Customer_87,Lipstick,Revlon,Medium,4,48,Delhi,Retail,Cash,1
+3695,25-04-2025,,Primer,Maybelline,,3,57,Hyderabad,Distributor,Card,3
+3584,04-01-2025,Customer_39,Mascara,MAC,Red,4,60,Delhi,Distributor,Card,5
+3302,28-03-2024,Customer_247,Primer,Huda Beauty,Pink,3,57,Delhi,Retail,Cash,2
+3860,07-10-2025,Customer_266,Highlighter,Nykaa,Light,5,125,Bangalore,Online,Wallet,2
+3468,10-09-2024,Customer_322,Mascara,Maybelline,Dark,5,75,Hyderabad,Distributor,,3
+3925,11-12-2025,Customer_98,Compact Powder,Revlon,Peach,1,22,Chennai,Online,Card,4
+3927,13-12-2025,Customer_349,Mascara,Revlon,Dark,2,30,Hyderabad,Online,UPI,4
+3174,21-11-2023,Customer_184,Concealer,Fenty Beauty,Medium,1,16,Bangalore,Distributor,Card,3
+3776,15-07-2025,Customer_342,Eyeliner,Nykaa,Nude,5,50,Hyderabad,Distributor,UPI,3
+3155,02-11-2023,,Primer,Huda Beauty,Medium,5,95,Bangalore,Online,Card,5
+3533,14-11-2024,,Mascara,Nykaa,Pink,5,75,Mumbai,Retail,,5
+3305,31-03-2024,Customer_208,Blush,Nykaa,Red,5,90,Chennai,Distributor,Wallet,3
+3982,06-02-2026,Customer_365,Mascara,Lakmé,Peach,1,15,Mumbai,Distributor,Cash,3
+3538,19-11-2024,Customer_323,Mascara,Huda Beauty,Nude,5,75,Bangalore,Distributor,UPI,4
+3966,21-01-2026,Customer_261,Nail Polish,Lakmé,Peach,4,32,Bangalore,Online,Wallet,1
+3072,11-08-2023,Customer_273,Mascara,Nykaa,Nude,3,45,Mumbai,Online,UPI,4
+3998,22-02-2026,Customer_187,Compact Powder,Nykaa,Red,4,88,Delhi,Retail,Cash,2
+3947,02-01-2026,,Eyeliner,Fenty Beauty,Transparent,3,30,Bangalore,Distributor,Wallet,4
+3800,08-08-2025,Customer_13,,Revlon,Light,3,60,Chennai,Online,Cash,4
+3745,14-06-2025,Customer_330,,Nykaa,Pink,4,60,Chennai,Distributor,Cash,1
+3914,30-11-2025,Customer_299,Highlighter,Maybelline,Pink,3,75,Chennai,Distributor,UPI,4
+3790,29-07-2025,Customer_124,,Fenty Beauty,Medium,4,40,Hyderabad,Online,,4
+3984,08-02-2026,,Mascara,Lakmé,Dark,5,75,Delhi,Retail,Cash,5
+3980,04-02-2026,Customer_373,Primer,Huda Beauty,Nude,3,57,Bangalore,Distributor,UPI,4
+3625,14-02-2025,Customer_190,Highlighter,Huda Beauty,Medium,4,100,Mumbai,Retail,UPI,2
+3220,06-01-2024,Customer_91,Concealer,Revlon,Coral,2,32,Chennai,Retail,UPI,2
+3801,09-08-2025,Customer_202,Eyeliner,Revlon,Medium,1,10,Mumbai,Online,Cash,2
+3353,18-05-2024,Customer_59,Mascara,Lakmé,Brown,1,15,Hyderabad,Retail,UPI,4
+3288,14-03-2024,Customer_21,Highlighter,Nykaa,Medium,2,50,Bangalore,Retail,Cash,2
+3626,15-02-2025,Customer_4,Lipstick,Maybelline,Light,5,60,Hyderabad,Distributor,Cash,2
+3479,21-09-2024,Customer_263,Primer,Huda Beauty,Transparent,5,95,Bangalore,Online,Card,1
+3595,15-01-2025,Customer_278,Compact Powder,Nykaa,Brown,1,22,Bangalore,Distributor,Cash,3
+3071,10-08-2023,Customer_99,Primer,Nykaa,Transparent,4,76,Bangalore,Distributor,Card,1
+3201,18-12-2023,Customer_100,Concealer,MAC,Brown,4,64,Chennai,Distributor,UPI,4
+3617,06-02-2025,Customer_216,Foundation,Maybelline,Medium,2,40,Hyderabad,Online,Wallet,2
+3856,03-10-2025,Customer_385,Concealer,Maybelline,Peach,1,16,Mumbai,Distributor,Card,3
+3564,15-12-2024,Customer_307,Blush,Nykaa,,4,72,Bangalore,Retail,Cash,4
+3782,21-07-2025,Customer_279,Mascara,Lakmé,Red,5,75,Chennai,Retail,Wallet,4
+3144,22-10-2023,Customer_354,Compact Powder,Fenty Beauty,,3,66,Bangalore,Distributor,Cash,5
+3618,07-02-2025,Customer_42,Primer,Nykaa,Light,3,57,Delhi,Distributor,Card,1
+3994,18-02-2026,Customer_83,Lipstick,Revlon,Red,5,60,Mumbai,Retail,Cash,2
+3285,11-03-2024,Customer_177,Eyeliner,MAC,Pink,1,10,Bangalore,Online,Card,5
+3080,19-08-2023,Customer_372,Eyeliner,Nykaa,Transparent,5,50,Mumbai,Distributor,UPI,4
+3588,08-01-2025,Customer_148,Mascara,Fenty Beauty,Red,3,45,Chennai,Retail,Card,2
+3924,10-12-2025,Customer_168,Nail Polish,Maybelline,Peach,2,16,Chennai,Distributor,,2
+3541,22-11-2024,Customer_117,,Lakmé,Pink,3,48,Delhi,Distributor,UPI,5
+3202,19-12-2023,Customer_187,Mascara,Fenty Beauty,Medium,4,60,Bangalore,Online,UPI,5
+3121,29-09-2023,Customer_41,Primer,Nykaa,Dark,3,57,Hyderabad,Retail,Wallet,3
+3032,02-07-2023,Customer_42,,Huda Beauty,Medium,1,16,Delhi,Distributor,Card,4
+3818,26-08-2025,Customer_385,Eyeliner,Fenty Beauty,Nude,5,50,Hyderabad,Retail,Wallet,2
+3535,16-11-2024,Customer_162,Highlighter,L'Oréal,Transparent,3,75,Bangalore,Distributor,Card,1
+3374,08-06-2024,Customer_300,Primer,MAC,Red,1,19,Delhi,Retail,UPI,1
+3002,02-06-2023,Customer_223,Eyeliner,Lakmé,Brown,5,50,Delhi,Retail,Cash,5
+3231,17-01-2024,Customer_261,Mascara,Maybelline,Brown,3,45,Delhi,Online,Wallet,2
+3332,27-04-2024,Customer_328,Highlighter,Fenty Beauty,Nude,2,50,Bangalore,Online,Cash,4
+3162,09-11-2023,Customer_124,Concealer,Maybelline,Transparent,3,48,Chennai,Retail,UPI,3
+3236,22-01-2024,Customer_177,Concealer,Lakmé,Peach,1,16,Hyderabad,Online,Wallet,1
+3036,06-07-2023,Customer_235,,Maybelline,Coral,3,66,Mumbai,Online,Card,3
+3020,20-06-2023,Customer_374,Nail Polish,Nykaa,Red,3,24,Delhi,Online,Card,1
+3614,03-02-2025,Customer_176,Highlighter,L'Oréal,Nude,1,25,Mumbai,Online,,5
+3383,17-06-2024,Customer_307,Primer,Huda Beauty,Brown,5,95,Hyderabad,Online,UPI,4
+3851,28-09-2025,Customer_105,Lipstick,MAC,Brown,3,36,Delhi,Distributor,Cash,2
+3997,21-02-2026,Customer_118,Compact Powder,Maybelline,Transparent,2,44,Bangalore,Retail,Cash,3
+3822,30-08-2025,Customer_165,Concealer,Maybelline,Coral,4,64,Chennai,Online,Card,2
+3019,19-06-2023,Customer_321,Concealer,Fenty Beauty,Medium,3,48,Delhi,Online,Cash,2
+3637,26-02-2025,Customer_146,Lipstick,Huda Beauty,Medium,5,60,Chennai,Distributor,Cash,4
+3104,12-09-2023,Customer_356,Compact Powder,Nykaa,,1,22,Mumbai,Retail,Cash,5
+3759,28-06-2025,Customer_373,Compact Powder,MAC,Medium,1,22,Bangalore,Retail,,1
+3523,04-11-2024,Customer_166,Primer,Fenty Beauty,Pink,5,95,Mumbai,Online,Cash,3
+3190,07-12-2023,Customer_251,Primer,Revlon,Light,4,76,Delhi,Online,,3
+3594,14-01-2025,Customer_45,Eyeliner,MAC,Light,4,40,Delhi,Distributor,,5
+3897,13-11-2025,Customer_53,Eyeliner,Nykaa,Pink,5,50,Delhi,Distributor,Cash,2
+3387,21-06-2024,Customer_42,Mascara,Fenty Beauty,Peach,2,30,Bangalore,Retail,Card,4
+3570,21-12-2024,Customer_113,,Nykaa,Brown,3,75,Mumbai,Distributor,Card,5
+3042,12-07-2023,Customer_53,Lipstick,Fenty Beauty,Nude,1,12,Bangalore,Retail,Card,1
+3272,27-02-2024,Customer_228,Blush,Lakmé,Brown,4,72,Mumbai,Online,Wallet,2
+3211,28-12-2023,Customer_170,Nail Polish,L'Oréal,Red,3,24,Mumbai,Online,Cash,5
+3310,05-04-2024,Customer_329,Mascara,MAC,Medium,3,45,Chennai,Distributor,Cash,3
+3731,31-05-2025,Customer_116,Nail Polish,MAC,Brown,2,16,Chennai,Retail,Cash,1
+3965,20-01-2026,Customer_308,Primer,Maybelline,Light,3,57,Chennai,Retail,Card,2
+3445,18-08-2024,Customer_375,Concealer,MAC,,5,80,Hyderabad,Distributor,,4
+3850,27-09-2025,Customer_64,Blush,Lakmé,Red,5,90,Delhi,Distributor,Cash,5
+3066,05-08-2023,Customer_19,Highlighter,Lakmé,Red,5,125,Chennai,Online,Cash,3
+3433,06-08-2024,,Mascara,Huda Beauty,Dark,2,30,Mumbai,Retail,UPI,3
+3648,09-03-2025,Customer_62,Eyeliner,Nykaa,Peach,2,20,Mumbai,Distributor,Wallet,5
+3291,17-03-2024,Customer_204,Concealer,MAC,Brown,1,16,Hyderabad,Distributor,Wallet,1
+3880,27-10-2025,Customer_136,Foundation,L'Oréal,Medium,5,100,Bangalore,Retail,UPI,2
+3482,24-09-2024,Customer_165,Blush,MAC,Medium,1,18,Delhi,Online,Wallet,4
+3391,25-06-2024,Customer_50,Mascara,L'Oréal,,4,60,Chennai,Online,Card,3
+3642,03-03-2025,Customer_31,Highlighter,Maybelline,Transparent,5,125,Bangalore,Distributor,UPI,2
+3690,20-04-2025,Customer_212,Foundation,Fenty Beauty,Nude,4,80,Bangalore,Online,Wallet,3
+3204,21-12-2023,Customer_267,Primer,Nykaa,Coral,4,76,Mumbai,Distributor,UPI,3
+3351,16-05-2024,Customer_169,Foundation,MAC,Light,5,100,Bangalore,Online,Card,4
+3641,02-03-2025,Customer_216,Mascara,Huda Beauty,,3,45,Hyderabad,Retail,Card,2
+3881,28-10-2025,Customer_58,Eyeliner,L'Oréal,Pink,3,30,Bangalore,Retail,Cash,5
+3058,28-07-2023,Customer_307,,MAC,Coral,3,75,Chennai,Distributor,UPI,1
+3922,08-12-2025,Customer_245,Blush,Nykaa,Peach,3,54,Chennai,Distributor,,3
+3769,08-07-2025,Customer_134,Lipstick,Huda Beauty,Brown,2,24,Delhi,Distributor,Cash,1
+3370,04-06-2024,Customer_27,Foundation,Fenty Beauty,Peach,2,40,Delhi,Distributor,Card,1
+3348,13-05-2024,Customer_108,Highlighter,Maybelline,,1,25,Chennai,Retail,UPI,1
+3915,01-12-2025,Customer_221,Compact Powder,Lakmé,Coral,2,44,Hyderabad,Online,Cash,5
+3599,19-01-2025,Customer_58,Mascara,Lakmé,Transparent,4,60,Mumbai,Online,,4
+3135,13-10-2023,Customer_137,,L'Oréal,Medium,2,38,Bangalore,Retail,UPI,3
+3619,08-02-2025,Customer_168,,Nykaa,Pink,4,40,Mumbai,Retail,UPI,4
+3953,08-01-2026,Customer_34,Foundation,Huda Beauty,Nude,2,40,Chennai,Distributor,Wallet,2
+3974,29-01-2026,Customer_47,Lipstick,Fenty Beauty,Nude,4,48,Chennai,Online,Cash,1
+3585,05-01-2025,Customer_133,Foundation,Fenty Beauty,Pink,2,40,Delhi,Distributor,Wallet,3
+3732,01-06-2025,Customer_357,Eyeliner,L'Oréal,Brown,5,50,Bangalore,Distributor,,3
+3846,23-09-2025,Customer_242,Concealer,Nykaa,Brown,1,16,Hyderabad,Online,UPI,4
+3821,29-08-2025,Customer_20,Mascara,L'Oréal,Brown,3,45,Mumbai,Online,UPI,4
+3988,12-02-2026,Customer_221,Nail Polish,Nykaa,Pink,3,24,Bangalore,Online,Cash,5
+3001,01-06-2023,Customer_63,Highlighter,Maybelline,Red,5,125,Delhi,Online,Cash,3
+3977,01-02-2026,Customer_39,Primer,Huda Beauty,Light,3,57,Chennai,Distributor,Cash,2
+3156,03-11-2023,Customer_151,Mascara,Lakmé,,1,15,Mumbai,Online,Cash,5
+3424,28-07-2024,Customer_164,Eyeliner,MAC,,3,30,Chennai,Online,Cash,4
+3819,27-08-2025,Customer_241,Primer,MAC,Red,5,95,Mumbai,Online,Cash,2
+3279,05-03-2024,Customer_312,Compact Powder,MAC,Medium,5,110,Mumbai,Online,UPI,5
+3943,29-12-2025,Customer_360,Highlighter,Revlon,Red,1,25,Chennai,Online,Card,2
+3762,01-07-2025,Customer_248,Concealer,L'Oréal,,1,16,Mumbai,Retail,Card,1
+3763,02-07-2025,Customer_135,Highlighter,Huda Beauty,Dark,5,125,Mumbai,Online,Wallet,2
+3466,08-09-2024,Customer_217,Foundation,Fenty Beauty,Red,3,60,Hyderabad,Distributor,UPI,2
+3186,03-12-2023,Customer_164,Foundation,L'Oréal,Nude,1,20,Mumbai,Online,Card,1
+3580,31-12-2024,Customer_289,Foundation,L'Oréal,Dark,4,80,Hyderabad,Retail,UPI,3
+3668,29-03-2025,Customer_384,Eyeliner,Huda Beauty,Brown,4,40,Chennai,Retail,Wallet,5
+3264,19-02-2024,Customer_334,Nail Polish,Huda Beauty,Transparent,3,24,Chennai,Distributor,Wallet,3
+3134,12-10-2023,Customer_199,Foundation,Lakmé,Coral,1,20,Mumbai,Distributor,Wallet,1
+3684,14-04-2025,Customer_213,Blush,L'Oréal,Brown,3,54,Mumbai,Online,Cash,1
+3267,22-02-2024,Customer_243,Eyeliner,Nykaa,Peach,1,10,Chennai,Distributor,,5
+3137,15-10-2023,Customer_281,Compact Powder,Revlon,Peach,4,88,Chennai,Retail,UPI,5
+3153,31-10-2023,Customer_73,Blush,Lakmé,Light,3,54,Mumbai,Retail,Cash,4
+3765,04-07-2025,Customer_131,Nail Polish,Lakmé,Peach,5,40,Bangalore,Retail,Card,5
+3197,14-12-2023,Customer_369,Mascara,L'Oréal,Dark,5,75,Mumbai,Retail,Card,2
+3338,03-05-2024,Customer_378,Highlighter,Nykaa,Dark,2,50,Chennai,Distributor,Cash,3
+3567,18-12-2024,Customer_380,Nail Polish,Lakmé,Pink,3,24,Mumbai,Distributor,UPI,5
+3525,06-11-2024,Customer_23,,Fenty Beauty,Light,4,80,Mumbai,Online,UPI,1
+3970,25-01-2026,,Concealer,Huda Beauty,Medium,2,32,Chennai,Retail,Cash,2
+3196,13-12-2023,Customer_355,Mascara,Maybelline,Brown,5,75,Bangalore,Distributor,Card,4
+3993,17-02-2026,Customer_353,Blush,Revlon,Pink,3,54,Hyderabad,Online,Wallet,1
+3898,14-11-2025,Customer_239,Highlighter,MAC,Brown,3,75,Hyderabad,Retail,Card,3
+3507,19-10-2024,Customer_139,Mascara,Huda Beauty,Pink,3,45,Bangalore,Online,UPI,1
+3178,25-11-2023,Customer_78,Blush,Huda Beauty,Pink,5,90,Mumbai,Retail,UPI,4
+3563,14-12-2024,Customer_315,Nail Polish,Maybelline,Light,3,24,Mumbai,Retail,Cash,1
+3948,03-01-2026,Customer_156,Compact Powder,MAC,Coral,4,88,Mumbai,Distributor,Wallet,1
+3490,02-10-2024,Customer_285,Lipstick,Revlon,Red,3,36,Hyderabad,Online,UPI,5
+3084,23-08-2023,Customer_351,Nail Polish,Maybelline,Dark,4,32,Hyderabad,Online,Card,5
+3270,25-02-2024,Customer_78,Lipstick,MAC,Pink,5,60,Bangalore,Online,Card,2
+3781,20-07-2025,Customer_28,Nail Polish,Revlon,Transparent,3,24,Chennai,Distributor,UPI,3
+3422,26-07-2024,Customer_397,Highlighter,Lakmé,Transparent,2,50,Bangalore,Retail,Card,3
+3670,31-03-2025,Customer_63,Compact Powder,Nykaa,Brown,5,110,Chennai,Retail,UPI,1
+3506,18-10-2024,Customer_338,Mascara,MAC,Nude,2,30,Delhi,Online,Card,1
+3702,02-05-2025,Customer_209,Primer,Maybelline,Coral,1,19,Delhi,Retail,Card,3
+3053,23-07-2023,Customer_185,Highlighter,Revlon,Nude,4,100,Mumbai,Retail,Cash,2
+3322,17-04-2024,Customer_137,Foundation,L'Oréal,Transparent,4,80,Delhi,Retail,Wallet,5
+3849,26-09-2025,Customer_151,Concealer,Maybelline,Transparent,2,32,Chennai,Retail,Wallet,5
+3992,16-02-2026,Customer_4,Compact Powder,Fenty Beauty,Medium,4,88,Delhi,Retail,Card,5
+3464,06-09-2024,Customer_50,Primer,L'Oréal,Pink,5,95,Delhi,Distributor,Card,4
+3465,07-09-2024,Customer_192,Compact Powder,L'Oréal,Medium,3,66,Bangalore,Online,Card,1
+3812,20-08-2025,Customer_364,Foundation,L'Oréal,Coral,4,80,Bangalore,Online,Card,5
+3147,25-10-2023,Customer_101,Nail Polish,Fenty Beauty,Peach,2,16,Delhi,Retail,,1
+3016,16-06-2023,Customer_368,Compact Powder,Lakmé,Red,3,66,Hyderabad,Online,UPI,2
+3315,10-04-2024,Customer_7,,Fenty Beauty,Light,5,90,Chennai,Online,Wallet,3
+3884,31-10-2025,Customer_4,Blush,L'Oréal,Coral,3,54,Chennai,Online,UPI,4
+3804,12-08-2025,Customer_380,Concealer,Revlon,Coral,1,16,Hyderabad,Distributor,Cash,2
+3591,11-01-2025,Customer_10,Highlighter,Revlon,Medium,3,75,Hyderabad,Retail,UPI,2
+3671,01-04-2025,Customer_261,Foundation,Fenty Beauty,Dark,5,100,Chennai,Retail,UPI,2
